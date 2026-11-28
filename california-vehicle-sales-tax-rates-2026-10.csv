@@ -1,0 +1,542 @@
+location,county,type,rate_percent,effective_date,tax_on_10000_usd
+Adelanto,San Bernardino,City,7.75,2026-10-01,775.0
+Agoura Hills,Los Angeles,City,10.25,2026-10-01,1025.0
+Alameda,Alameda,City,10.75,2026-10-01,1075.0
+Alameda County,Alameda,County (unincorporated),10.25,2026-10-01,1025.0
+Albany,Alameda,City,10.75,2026-10-01,1075.0
+Alhambra,Los Angeles,City,11.0,2026-10-01,1100.0
+Aliso Viejo,Orange,City,7.75,2026-10-01,775.0
+Alpine County,Alpine,County (unincorporated),7.25,2026-10-01,725.0
+Alturas,Modoc,City,7.25,2026-10-01,725.0
+Amador City,Amador,City,8.0,2026-10-01,800.0
+Amador County,Amador,County (unincorporated),7.75,2026-10-01,775.0
+American Canyon,Napa,City,7.75,2026-10-01,775.0
+Anaheim,Orange,City,7.75,2026-10-01,775.0
+Anderson,Shasta,City,7.75,2026-10-01,775.0
+Angels Camp,Calaveras,City,8.75,2026-10-01,875.0
+Antioch,Contra Costa,City,9.75,2026-10-01,975.0
+Apple Valley,San Bernardino,City,8.75,2026-10-01,875.0
+Arcadia,Los Angeles,City,11.0,2026-10-01,1100.0
+Arcata,Humboldt,City,10.25,2026-10-01,1025.0
+Arroyo Grande,San Luis Obispo,City,8.75,2026-10-01,875.0
+Artesia,Los Angeles,City,11.0,2026-10-01,1100.0
+Arvin,Kern,City,8.25,2026-10-01,825.0
+Atascadero,San Luis Obispo,City,8.75,2026-10-01,875.0
+Atherton,San Mateo,City,9.375,2026-10-01,937.5
+Atwater,Merced,City,8.75,2026-10-01,875.0
+Auburn,Placer,City,7.25,2026-10-01,725.0
+Avalon,Los Angeles,City,10.75,2026-10-01,1075.0
+Avenal,Kings,City,8.25,2026-10-01,825.0
+Azusa,Los Angeles,City,11.25,2026-10-01,1125.0
+Bakersfield,Kern,City,8.25,2026-10-01,825.0
+Baldwin Park,Los Angeles,City,11.0,2026-10-01,1100.0
+Banning,Riverside,City,7.75,2026-10-01,775.0
+Barstow,San Bernardino,City,8.75,2026-10-01,875.0
+Beaumont,Riverside,City,7.75,2026-10-01,775.0
+Bell,Los Angeles,City,10.25,2026-10-01,1025.0
+Bell Gardens,Los Angeles,City,11.25,2026-10-01,1125.0
+Bellflower,Los Angeles,City,11.0,2026-10-01,1100.0
+Belmont,San Mateo,City,9.875,2026-10-01,987.5
+Belvedere,Marin,City,8.25,2026-10-01,825.0
+Benicia,Solano,City,9.625,2026-10-01,962.5
+Berkeley,Alameda,City,10.25,2026-10-01,1025.0
+Beverly Hills,Los Angeles,City,10.25,2026-10-01,1025.0
+Big Bear Lake,San Bernardino,City,7.75,2026-10-01,775.0
+Biggs,Butte,City,8.25,2026-10-01,825.0
+Bishop,Inyo,City,8.75,2026-10-01,875.0
+Blue Lake,Humboldt,City,9.75,2026-10-01,975.0
+Blythe,Riverside,City,8.75,2026-10-01,875.0
+Bradbury,Los Angeles,City,10.25,2026-10-01,1025.0
+Brawley,Imperial,City,8.75,2026-10-01,875.0
+Brea,Orange,City,7.75,2026-10-01,775.0
+Brentwood,Contra Costa,City,8.75,2026-10-01,875.0
+Brisbane,San Mateo,City,9.875,2026-10-01,987.5
+Buellton,Santa Barbara,City,7.75,2026-10-01,775.0
+Buena Park,Orange,City,8.75,2026-10-01,875.0
+Burbank,Los Angeles,City,11.0,2026-10-01,1100.0
+Burlingame,San Mateo,City,9.625,2026-10-01,962.5
+Butte County,Butte,County (unincorporated),8.25,2026-10-01,825.0
+Calabasas,Los Angeles,City,11.25,2026-10-01,1125.0
+Calaveras County,Calaveras,County (unincorporated),8.25,2026-10-01,825.0
+Calexico,Imperial,City,8.25,2026-10-01,825.0
+California City,Kern,City,8.25,2026-10-01,825.0
+Calimesa,Riverside,City,7.75,2026-10-01,775.0
+Calipatria,Imperial,City,7.75,2026-10-01,775.0
+Calistoga,Napa,City,7.75,2026-10-01,775.0
+Camarillo,Ventura,City,7.25,2026-10-01,725.0
+Campbell,Santa Clara,City,10.5,2026-10-01,1050.0
+Canyon Lake,Riverside,City,7.75,2026-10-01,775.0
+Capitola,Santa Cruz,City,9.25,2026-10-01,925.0
+Carlsbad,San Diego,City,7.75,2026-10-01,775.0
+Carmel-by-the-Sea,Monterey,City,9.25,2026-10-01,925.0
+Carpinteria,Santa Barbara,City,9.0,2026-10-01,900.0
+Carson,Los Angeles,City,11.0,2026-10-01,1100.0
+Cathedral City,Riverside,City,9.25,2026-10-01,925.0
+Ceres,Stanislaus,City,8.375,2026-10-01,837.5
+Cerritos,Los Angeles,City,10.25,2026-10-01,1025.0
+Chico,Butte,City,9.25,2026-10-01,925.0
+Chino,San Bernardino,City,8.75,2026-10-01,875.0
+Chino Hills,San Bernardino,City,7.75,2026-10-01,775.0
+Chowchilla,Madera,City,8.75,2026-10-01,875.0
+Chula Vista,San Diego,City,8.75,2026-10-01,875.0
+Citrus Heights,Sacramento,City,7.75,2026-10-01,775.0
+City of Commerce,Los Angeles,City,11.25,2026-10-01,1125.0
+City of Industry,Los Angeles,City,10.25,2026-10-01,1025.0
+Claremont,Los Angeles,City,10.25,2026-10-01,1025.0
+Clayton,Contra Costa,City,8.75,2026-10-01,875.0
+Clearlake,Lake,City,8.75,2026-10-01,875.0
+Cloverdale,Sonoma,City,10.0,2026-10-01,1000.0
+Clovis,Fresno,City,8.975,2026-10-01,897.5
+Coachella,Riverside,City,8.75,2026-10-01,875.0
+Coalinga,Fresno,City,8.975,2026-10-01,897.5
+Colfax,Placer,City,7.25,2026-10-01,725.0
+Colma,San Mateo,City,9.875,2026-10-01,987.5
+Colton,San Bernardino,City,8.75,2026-10-01,875.0
+Colusa,Colusa,City,8.75,2026-10-01,875.0
+Colusa County,Colusa,County (unincorporated),7.75,2026-10-01,775.0
+Compton,Los Angeles,City,11.25,2026-10-01,1125.0
+Concord,Contra Costa,City,9.75,2026-10-01,975.0
+Contra Costa County,Contra Costa,County (unincorporated),8.75,2026-10-01,875.0
+Corcoran,Kings,City,8.25,2026-10-01,825.0
+Corning,Tehama,City,7.75,2026-10-01,775.0
+Corona,Riverside,City,8.75,2026-10-01,875.0
+Coronado,San Diego,City,7.75,2026-10-01,775.0
+Corte Madera,Marin,City,9.0,2026-10-01,900.0
+Costa Mesa,Orange,City,7.75,2026-10-01,775.0
+Cotati,Sonoma,City,10.25,2026-10-01,1025.0
+Covina,Los Angeles,City,11.25,2026-10-01,1125.0
+Crescent City,Del Norte,City,8.25,2026-10-01,825.0
+Cudahy,Los Angeles,City,11.0,2026-10-01,1100.0
+Culver City,Los Angeles,City,11.25,2026-10-01,1125.0
+Cupertino,Santa Clara,City,9.75,2026-10-01,975.0
+Cypress,Orange,City,7.75,2026-10-01,775.0
+Daly City,San Mateo,City,9.875,2026-10-01,987.5
+Dana Point,Orange,City,7.75,2026-10-01,775.0
+Danville,Contra Costa,City,8.75,2026-10-01,875.0
+Davis,Yolo,City,9.25,2026-10-01,925.0
+Del Mar,San Diego,City,8.75,2026-10-01,875.0
+Del Norte County Unincorporated Area,Del Norte,Unincorporated area,8.25,2026-10-01,825.0
+Del Rey Oaks,Monterey,City,9.25,2026-10-01,925.0
+Delano,Kern,City,8.25,2026-10-01,825.0
+Desert Hot Springs,Riverside,City,8.75,2026-10-01,875.0
+Diamond Bar,Los Angeles,City,10.25,2026-10-01,1025.0
+Dinuba,Tulare,City,8.5,2026-10-01,850.0
+Dixon,Solano,City,8.375,2026-10-01,837.5
+Dorris,Siskiyou,City,7.25,2026-10-01,725.0
+Dos Palos,Merced,City,8.25,2026-10-01,825.0
+Downey,Los Angeles,City,11.0,2026-10-01,1100.0
+Duarte,Los Angeles,City,11.0,2026-10-01,1100.0
+Dublin,Alameda,City,10.25,2026-10-01,1025.0
+Dunsmuir,Siskiyou,City,8.25,2026-10-01,825.0
+East Palo Alto,San Mateo,City,9.875,2026-10-01,987.5
+Eastvale,Riverside,City,7.75,2026-10-01,775.0
+El Cajon,San Diego,City,8.25,2026-10-01,825.0
+El Centro,Imperial,City,8.25,2026-10-01,825.0
+El Cerrito,Contra Costa,City,10.25,2026-10-01,1025.0
+El Dorado County,El Dorado,County (unincorporated),7.25,2026-10-01,725.0
+El Monte,Los Angeles,City,11.0,2026-10-01,1100.0
+El Segundo,Los Angeles,City,10.75,2026-10-01,1075.0
+Elk Grove,Sacramento,City,8.75,2026-10-01,875.0
+Emeryville,Alameda,City,10.5,2026-10-01,1050.0
+Encinitas,San Diego,City,7.75,2026-10-01,775.0
+Escalon,San Joaquin,City,8.75,2026-10-01,875.0
+Escondido,San Diego,City,8.75,2026-10-01,875.0
+Etna,Siskiyou,City,7.25,2026-10-01,725.0
+Eureka,Humboldt,City,10.25,2026-10-01,1025.0
+Exeter,Tulare,City,8.75,2026-10-01,875.0
+Fairfax,Marin,City,9.0,2026-10-01,900.0
+Fairfield,Solano,City,8.375,2026-10-01,837.5
+Farmersville,Tulare,City,8.75,2026-10-01,875.0
+Ferndale,Humboldt,City,9.5,2026-10-01,950.0
+Fillmore,Ventura,City,7.25,2026-10-01,725.0
+Firebaugh,Fresno,City,7.975,2026-10-01,797.5
+Folsom,Sacramento,City,7.75,2026-10-01,775.0
+Fontana,San Bernardino,City,8.75,2026-10-01,875.0
+Fort Bragg,Mendocino,City,9.25,2026-10-01,925.0
+Fort Jones,Siskiyou,City,7.25,2026-10-01,725.0
+Fortuna,Humboldt,City,9.5,2026-10-01,950.0
+Foster City,San Mateo,City,9.375,2026-10-01,937.5
+Fountain Valley,Orange,City,8.75,2026-10-01,875.0
+Fowler,Fresno,City,8.975,2026-10-01,897.5
+Fremont,Alameda,City,10.25,2026-10-01,1025.0
+Fresno,Fresno,City,8.35,2026-10-01,835.0
+Fresno County,Fresno,County (unincorporated),7.975,2026-10-01,797.5
+Fullerton,Orange,City,7.75,2026-10-01,775.0
+Galt,Sacramento,City,9.25,2026-10-01,925.0
+Garden Grove,Orange,City,8.75,2026-10-01,875.0
+Gardena,Los Angeles,City,11.25,2026-10-01,1125.0
+Gilroy,Santa Clara,City,9.75,2026-10-01,975.0
+Glendale,Los Angeles,City,11.0,2026-10-01,1100.0
+Glendora,Los Angeles,City,11.25,2026-10-01,1125.0
+Glenn County,Glenn,County (unincorporated),7.25,2026-10-01,725.0
+Goleta,Santa Barbara,City,8.75,2026-10-01,875.0
+Gonzales,Monterey,City,8.75,2026-10-01,875.0
+Grand Terrace,San Bernardino,City,7.75,2026-10-01,775.0
+Grass Valley,Nevada,City,8.875,2026-10-01,887.5
+Greenfield,Monterey,City,9.5,2026-10-01,950.0
+Gridley,Butte,City,8.25,2026-10-01,825.0
+Grover Beach,San Luis Obispo,City,8.75,2026-10-01,875.0
+Guadalupe,Santa Barbara,City,8.75,2026-10-01,875.0
+Gustine,Merced,City,8.25,2026-10-01,825.0
+Half Moon Bay,San Mateo,City,9.875,2026-10-01,987.5
+Hanford,Kings,City,8.25,2026-10-01,825.0
+Hawaiian Gardens,Los Angeles,City,11.0,2026-10-01,1100.0
+Hawthorne,Los Angeles,City,11.0,2026-10-01,1100.0
+Hayward,Alameda,City,10.75,2026-10-01,1075.0
+Healdsburg,Sonoma,City,9.75,2026-10-01,975.0
+Hemet,Riverside,City,8.75,2026-10-01,875.0
+Hercules,Contra Costa,City,9.25,2026-10-01,925.0
+Hermosa Beach,Los Angeles,City,10.25,2026-10-01,1025.0
+Hesperia,San Bernardino,City,7.75,2026-10-01,775.0
+Hidden Hills,Los Angeles,City,10.25,2026-10-01,1025.0
+Highland,San Bernardino,City,7.75,2026-10-01,775.0
+Hillsborough,San Mateo,City,9.375,2026-10-01,937.5
+Hollister,San Benito,City,9.25,2026-10-01,925.0
+Holtville,Imperial,City,7.75,2026-10-01,775.0
+Hughson,Stanislaus,City,7.875,2026-10-01,787.5
+Humboldt County,Humboldt,County (unincorporated),8.75,2026-10-01,875.0
+Huntington Beach,Orange,City,7.75,2026-10-01,775.0
+Huntington Park,Los Angeles,City,11.0,2026-10-01,1100.0
+Huron,Fresno,City,8.975,2026-10-01,897.5
+Imperial,Imperial,City,7.75,2026-10-01,775.0
+Imperial Beach,San Diego,City,8.75,2026-10-01,875.0
+Imperial County,Imperial,County (unincorporated),7.75,2026-10-01,775.0
+Indian Wells,Riverside,City,7.75,2026-10-01,775.0
+Indio,Riverside,City,8.75,2026-10-01,875.0
+Inglewood,Los Angeles,City,10.75,2026-10-01,1075.0
+Inyo County,Inyo,County (unincorporated),7.75,2026-10-01,775.0
+Ione,Amador,City,7.75,2026-10-01,775.0
+Irvine,Orange,City,7.75,2026-10-01,775.0
+Irwindale,Los Angeles,City,11.25,2026-10-01,1125.0
+Isleton,Sacramento,City,8.75,2026-10-01,875.0
+Jackson,Amador,City,7.75,2026-10-01,775.0
+Jurupa Valley,Riverside,City,7.75,2026-10-01,775.0
+Kerman,Fresno,City,8.975,2026-10-01,897.5
+Kern County Unincorporated Area,Kern,Unincorporated area,8.25,2026-10-01,825.0
+King City,Monterey,City,8.75,2026-10-01,875.0
+Kings County,Kings,County (unincorporated),7.25,2026-10-01,725.0
+Kingsburg,Fresno,City,8.975,2026-10-01,897.5
+La Cañada Flintridge,Los Angeles,City,11.0,2026-10-01,1100.0
+La Habra,Orange,City,8.75,2026-10-01,875.0
+La Habra Heights,Los Angeles,City,10.25,2026-10-01,1025.0
+La Mesa,San Diego,City,8.5,2026-10-01,850.0
+La Mirada,Los Angeles,City,10.25,2026-10-01,1025.0
+La Palma,Orange,City,8.75,2026-10-01,875.0
+La Puente,Los Angeles,City,10.75,2026-10-01,1075.0
+La Quinta,Riverside,City,8.75,2026-10-01,875.0
+La Verne,Los Angeles,City,11.0,2026-10-01,1100.0
+Lafayette,Contra Costa,City,9.25,2026-10-01,925.0
+Laguna Beach,Orange,City,7.75,2026-10-01,775.0
+Laguna Hills,Orange,City,7.75,2026-10-01,775.0
+Laguna Niguel,Orange,City,7.75,2026-10-01,775.0
+Laguna Woods,Orange,City,7.75,2026-10-01,775.0
+Lake County,Lake,County (unincorporated),7.25,2026-10-01,725.0
+Lake Elsinore,Riverside,City,8.75,2026-10-01,875.0
+Lake Forest,Orange,City,7.75,2026-10-01,775.0
+Lakeport,Lake,City,8.75,2026-10-01,875.0
+Lakewood,Los Angeles,City,11.0,2026-10-01,1100.0
+Lancaster,Los Angeles,City,11.75,2026-10-01,1175.0
+Larkspur,Marin,City,9.25,2026-10-01,925.0
+Lassen County,Lassen,County (unincorporated),7.25,2026-10-01,725.0
+Lathrop,San Joaquin,City,8.75,2026-10-01,875.0
+Lawndale,Los Angeles,City,11.0,2026-10-01,1100.0
+Lemon Grove,San Diego,City,8.75,2026-10-01,875.0
+Lemoore,Kings,City,8.25,2026-10-01,825.0
+Lincoln,Placer,City,7.25,2026-10-01,725.0
+Lindsay,Tulare,City,8.75,2026-10-01,875.0
+Live Oak,Sutter,City,7.25,2026-10-01,725.0
+Livermore,Alameda,City,10.25,2026-10-01,1025.0
+Livingston,Merced,City,8.75,2026-10-01,875.0
+Lodi,San Joaquin,City,8.25,2026-10-01,825.0
+Loma Linda,San Bernardino,City,7.75,2026-10-01,775.0
+Lomita,Los Angeles,City,11.0,2026-10-01,1100.0
+Lompoc,Santa Barbara,City,8.75,2026-10-01,875.0
+Long Beach,Los Angeles,City,11.0,2026-10-01,1100.0
+Loomis,Placer,City,7.5,2026-10-01,750.0
+Los Alamitos,Orange,City,9.25,2026-10-01,925.0
+Los Altos,Santa Clara,City,9.75,2026-10-01,975.0
+Los Altos Hills,Santa Clara,City,9.75,2026-10-01,975.0
+Los Angeles,Los Angeles,City,10.25,2026-10-01,1025.0
+Los Angeles County,Los Angeles,County (unincorporated),10.25,2026-10-01,1025.0
+Los Banos,Merced,City,8.75,2026-10-01,875.0
+Los Gatos,Santa Clara,City,9.875,2026-10-01,987.5
+Loyalton,Sierra,City,7.25,2026-10-01,725.0
+Lynwood,Los Angeles,City,11.25,2026-10-01,1125.0
+Madera,Madera,City,8.25,2026-10-01,825.0
+Madera County,Madera,County (unincorporated),7.75,2026-10-01,775.0
+Malibu,Los Angeles,City,10.75,2026-10-01,1075.0
+Mammoth Lakes,Mono,City,7.75,2026-10-01,775.0
+Manhattan Beach,Los Angeles,City,10.75,2026-10-01,1075.0
+Manteca,San Joaquin,City,9.0,2026-10-01,900.0
+Maricopa,Kern,City,8.25,2026-10-01,825.0
+Marin County,Marin,County (unincorporated),8.25,2026-10-01,825.0
+Marina,Monterey,City,9.25,2026-10-01,925.0
+Mariposa County,Mariposa,County (unincorporated),8.25,2026-10-01,825.0
+Martinez,Contra Costa,City,9.75,2026-10-01,975.0
+Marysville,Yuba,City,8.25,2026-10-01,825.0
+Maywood,Los Angeles,City,10.25,2026-10-01,1025.0
+McFarland,Kern,City,9.25,2026-10-01,925.0
+Mendocino County,Mendocino,County (unincorporated),7.875,2026-10-01,787.5
+Mendota,Fresno,City,9.225,2026-10-01,922.5
+Menifee,Riverside,City,8.75,2026-10-01,875.0
+Menlo Park,San Mateo,City,9.375,2026-10-01,937.5
+Merced,Merced,City,8.25,2026-10-01,825.0
+Merced County,Merced,County (unincorporated),7.75,2026-10-01,775.0
+Mill Valley,Marin,City,9.25,2026-10-01,925.0
+Millbrae,San Mateo,City,9.375,2026-10-01,937.5
+Milpitas,Santa Clara,City,10.0,2026-10-01,1000.0
+Mission Viejo,Orange,City,7.75,2026-10-01,775.0
+Modesto,Stanislaus,City,8.875,2026-10-01,887.5
+Modoc County,Modoc,County (unincorporated),7.25,2026-10-01,725.0
+Mono County,Mono,County (unincorporated),7.25,2026-10-01,725.0
+Monrovia,Los Angeles,City,11.0,2026-10-01,1100.0
+Montague,Siskiyou,City,7.25,2026-10-01,725.0
+Montclair,San Bernardino,City,9.0,2026-10-01,900.0
+Monte Sereno,Santa Clara,City,9.75,2026-10-01,975.0
+Montebello,Los Angeles,City,11.0,2026-10-01,1100.0
+Monterey,Monterey,City,9.25,2026-10-01,925.0
+Monterey County Unincorporated Area,Monterey,Unincorporated area,8.75,2026-10-01,875.0
+Monterey Park,Los Angeles,City,11.0,2026-10-01,1100.0
+Moorpark,Ventura,City,7.25,2026-10-01,725.0
+Moraga,Contra Costa,City,9.75,2026-10-01,975.0
+Moreno Valley,Riverside,City,8.75,2026-10-01,875.0
+Morgan Hill,Santa Clara,City,9.75,2026-10-01,975.0
+Morro Bay,San Luis Obispo,City,8.75,2026-10-01,875.0
+Mount Shasta,Siskiyou,City,7.5,2026-10-01,750.0
+Mountain House,San Joaquin,City,7.75,2026-10-01,775.0
+Mountain View,Santa Clara,City,9.75,2026-10-01,975.0
+Murrieta,Riverside,City,8.75,2026-10-01,875.0
+Napa,Napa,City,8.75,2026-10-01,875.0
+Napa County,Napa,County (unincorporated),7.75,2026-10-01,775.0
+National City,San Diego,City,8.75,2026-10-01,875.0
+Needles,San Bernardino,City,7.75,2026-10-01,775.0
+Nevada City,Nevada,City,8.875,2026-10-01,887.5
+Nevada County,Nevada,County (unincorporated),7.5,2026-10-01,750.0
+Newark,Alameda,City,10.75,2026-10-01,1075.0
+Newman,Stanislaus,City,7.875,2026-10-01,787.5
+Newport Beach,Orange,City,7.75,2026-10-01,775.0
+Norco,Riverside,City,8.75,2026-10-01,875.0
+Norwalk,Los Angeles,City,11.0,2026-10-01,1100.0
+Novato,Marin,City,9.25,2026-10-01,925.0
+Oakdale,Stanislaus,City,8.375,2026-10-01,837.5
+Oakland,Alameda,City,10.75,2026-10-01,1075.0
+Oakley,Contra Costa,City,8.75,2026-10-01,875.0
+Oceanside,San Diego,City,8.25,2026-10-01,825.0
+Ojai,Ventura,City,7.25,2026-10-01,725.0
+Ontario,San Bernardino,City,8.75,2026-10-01,875.0
+Orange,Orange,City,7.75,2026-10-01,775.0
+Orange County,Orange,County (unincorporated),7.75,2026-10-01,775.0
+Orange Cove,Fresno,City,7.975,2026-10-01,797.5
+Orinda,Contra Costa,City,9.75,2026-10-01,975.0
+Orland,Glenn,City,8.25,2026-10-01,825.0
+Oroville,Butte,City,9.25,2026-10-01,925.0
+Oxnard,Ventura,City,9.25,2026-10-01,925.0
+Pacific Grove,Monterey,City,9.25,2026-10-01,925.0
+Pacifica,San Mateo,City,9.875,2026-10-01,987.5
+Palm Desert,Riverside,City,8.75,2026-10-01,875.0
+Palm Springs,Riverside,City,9.25,2026-10-01,925.0
+Palmdale,Los Angeles,City,11.75,2026-10-01,1175.0
+Palo Alto,Santa Clara,City,9.75,2026-10-01,975.0
+Palos Verdes Estates,Los Angeles,City,10.25,2026-10-01,1025.0
+Paradise,Butte,City,8.75,2026-10-01,875.0
+Paramount,Los Angeles,City,11.0,2026-10-01,1100.0
+Parlier,Fresno,City,8.975,2026-10-01,897.5
+Pasadena,Los Angeles,City,11.0,2026-10-01,1100.0
+Paso Robles,San Luis Obispo,City,8.75,2026-10-01,875.0
+Patterson,Stanislaus,City,7.875,2026-10-01,787.5
+Perris,Riverside,City,8.75,2026-10-01,875.0
+Petaluma,Sonoma,City,10.25,2026-10-01,1025.0
+Pico Rivera,Los Angeles,City,11.25,2026-10-01,1125.0
+Piedmont,Alameda,City,10.25,2026-10-01,1025.0
+Pinole,Contra Costa,City,10.25,2026-10-01,1025.0
+Pismo Beach,San Luis Obispo,City,8.25,2026-10-01,825.0
+Pittsburg,Contra Costa,City,9.25,2026-10-01,925.0
+Placentia,Orange,City,8.75,2026-10-01,875.0
+Placer County,Placer,County (unincorporated),7.25,2026-10-01,725.0
+Placerville,El Dorado,City,8.25,2026-10-01,825.0
+Pleasant Hill,Contra Costa,City,9.25,2026-10-01,925.0
+Pleasanton,Alameda,City,10.25,2026-10-01,1025.0
+Plumas County,Plumas,County (unincorporated),7.25,2026-10-01,725.0
+Plymouth,Amador,City,7.75,2026-10-01,775.0
+Point Arena,Mendocino,City,9.25,2026-10-01,925.0
+Pomona,Los Angeles,City,11.0,2026-10-01,1100.0
+Port Hueneme,Ventura,City,8.75,2026-10-01,875.0
+Porterville,Tulare,City,9.25,2026-10-01,925.0
+Portola,Plumas,City,7.25,2026-10-01,725.0
+Portola Valley,San Mateo,City,9.375,2026-10-01,937.5
+Poway,San Diego,City,7.75,2026-10-01,775.0
+Rancho Cordova,Sacramento,City,8.75,2026-10-01,875.0
+Rancho Cucamonga,San Bernardino,City,7.75,2026-10-01,775.0
+Rancho Mirage,Riverside,City,7.75,2026-10-01,775.0
+Rancho Palos Verdes,Los Angeles,City,10.25,2026-10-01,1025.0
+Rancho Santa Margarita,Orange,City,7.75,2026-10-01,775.0
+Red Bluff,Tehama,City,8.5,2026-10-01,850.0
+Redding,Shasta,City,7.25,2026-10-01,725.0
+Redlands,San Bernardino,City,8.75,2026-10-01,875.0
+Redondo Beach,Los Angeles,City,10.25,2026-10-01,1025.0
+Redwood City,San Mateo,City,9.875,2026-10-01,987.5
+Reedley,Fresno,City,9.225,2026-10-01,922.5
+Rialto,San Bernardino,City,7.75,2026-10-01,775.0
+Richmond,Contra Costa,City,9.75,2026-10-01,975.0
+Ridgecrest,Kern,City,9.25,2026-10-01,925.0
+Rio Dell,Humboldt,City,9.5,2026-10-01,950.0
+Rio Vista,Solano,City,9.125,2026-10-01,912.5
+Ripon,San Joaquin,City,7.75,2026-10-01,775.0
+Riverbank,Stanislaus,City,7.875,2026-10-01,787.5
+Riverside,Riverside,City,8.75,2026-10-01,875.0
+Riverside County,Riverside,County (unincorporated),7.75,2026-10-01,775.0
+Rocklin,Placer,City,7.25,2026-10-01,725.0
+Rohnert Park,Sonoma,City,9.75,2026-10-01,975.0
+Rolling Hills,Los Angeles,City,10.25,2026-10-01,1025.0
+Rolling Hills Estates,Los Angeles,City,10.25,2026-10-01,1025.0
+Rosemead,Los Angeles,City,10.25,2026-10-01,1025.0
+Roseville,Placer,City,7.75,2026-10-01,775.0
+Ross,Marin,City,8.25,2026-10-01,825.0
+Sacramento,Sacramento,City,8.75,2026-10-01,875.0
+Sacramento County,Sacramento,County (unincorporated),7.75,2026-10-01,775.0
+Salinas,Monterey,City,9.25,2026-10-01,925.0
+San Anselmo,Marin,City,9.25,2026-10-01,925.0
+San Benito County,San Benito,County (unincorporated),8.25,2026-10-01,825.0
+San Bernardino,San Bernardino,City,8.75,2026-10-01,875.0
+San Bernardino County,San Bernardino,County (unincorporated),7.75,2026-10-01,775.0
+San Bruno,San Mateo,City,9.875,2026-10-01,987.5
+San Carlos,San Mateo,City,9.375,2026-10-01,937.5
+San Clemente,Orange,City,7.75,2026-10-01,775.0
+San Diego,San Diego,City,7.75,2026-10-01,775.0
+San Diego County,San Diego,County (unincorporated),7.75,2026-10-01,775.0
+San Dimas,Los Angeles,City,10.25,2026-10-01,1025.0
+San Fernando,Los Angeles,City,11.0,2026-10-01,1100.0
+San Francisco,San Francisco,City,8.625,2026-10-01,862.5
+San Francisco County,San Francisco,County (unincorporated),8.625,2026-10-01,862.5
+San Gabriel,Los Angeles,City,11.0,2026-10-01,1100.0
+San Jacinto,Riverside,City,8.75,2026-10-01,875.0
+San Joaquin,Fresno,City,7.975,2026-10-01,797.5
+San Joaquin County,San Joaquin,County (unincorporated),7.75,2026-10-01,775.0
+San Jose,Santa Clara,City,10.0,2026-10-01,1000.0
+San Juan Bautista,San Benito,City,9.0,2026-10-01,900.0
+San Juan Capistrano,Orange,City,7.75,2026-10-01,775.0
+San Leandro,Alameda,City,10.75,2026-10-01,1075.0
+San Luis Obispo,San Luis Obispo,City,8.75,2026-10-01,875.0
+San Luis Obispo County,San Luis Obispo,County (unincorporated),7.25,2026-10-01,725.0
+San Marcos,San Diego,City,8.75,2026-10-01,875.0
+San Marino,Los Angeles,City,11.25,2026-10-01,1125.0
+San Mateo,San Mateo,City,9.625,2026-10-01,962.5
+San Mateo County,San Mateo,County (unincorporated),9.375,2026-10-01,937.5
+San Pablo,Contra Costa,City,9.5,2026-10-01,950.0
+San Rafael,Marin,City,9.25,2026-10-01,925.0
+San Ramon,Contra Costa,City,9.75,2026-10-01,975.0
+Sand City,Monterey,City,9.25,2026-10-01,925.0
+Sanger,Fresno,City,8.725,2026-10-01,872.5
+Santa Ana,Orange,City,9.25,2026-10-01,925.0
+Santa Barbara,Santa Barbara,City,9.25,2026-10-01,925.0
+Santa Barbara County,Santa Barbara,County (unincorporated),7.75,2026-10-01,775.0
+Santa Clara,Santa Clara,City,9.75,2026-10-01,975.0
+Santa Clara County,Santa Clara,County (unincorporated),9.75,2026-10-01,975.0
+Santa Clarita,Los Angeles,City,10.25,2026-10-01,1025.0
+Santa Cruz,Santa Cruz,City,9.75,2026-10-01,975.0
+Santa Cruz County Unincorporated Area,Santa Cruz,Unincorporated area,9.5,2026-10-01,950.0
+Santa Fe Springs,Los Angeles,City,11.5,2026-10-01,1150.0
+Santa Maria,Santa Barbara,City,8.75,2026-10-01,875.0
+Santa Monica,Los Angeles,City,11.25,2026-10-01,1125.0
+Santa Paula,Ventura,City,9.25,2026-10-01,925.0
+Santa Rosa,Sonoma,City,10.0,2026-10-01,1000.0
+Santee,San Diego,City,7.75,2026-10-01,775.0
+Saratoga,Santa Clara,City,9.75,2026-10-01,975.0
+Sausalito,Marin,City,9.25,2026-10-01,925.0
+Scotts Valley,Santa Cruz,City,9.75,2026-10-01,975.0
+Seal Beach,Orange,City,9.25,2026-10-01,925.0
+Seaside,Monterey,City,9.25,2026-10-01,925.0
+Sebastopol,Sonoma,City,10.5,2026-10-01,1050.0
+Selma,Fresno,City,8.475,2026-10-01,847.5
+Shafter,Kern,City,7.25,2026-10-01,725.0
+Shasta County,Shasta,County (unincorporated),7.25,2026-10-01,725.0
+Shasta Lake,Shasta,City,7.25,2026-10-01,725.0
+Sierra County,Sierra,County (unincorporated),7.25,2026-10-01,725.0
+Sierra Madre,Los Angeles,City,11.0,2026-10-01,1100.0
+Signal Hill,Los Angeles,City,11.0,2026-10-01,1100.0
+Simi Valley,Ventura,City,7.25,2026-10-01,725.0
+Siskiyou County,Siskiyou,County (unincorporated),7.25,2026-10-01,725.0
+Solana Beach,San Diego,City,8.75,2026-10-01,875.0
+Solano County,Solano,County (unincorporated),7.375,2026-10-01,737.5
+Soledad,Monterey,City,9.25,2026-10-01,925.0
+Solvang,Santa Barbara,City,8.75,2026-10-01,875.0
+Sonoma,Sonoma,City,10.25,2026-10-01,1025.0
+Sonoma County,Sonoma,County (unincorporated),9.25,2026-10-01,925.0
+Sonora,Tuolumne,City,8.75,2026-10-01,875.0
+South El Monte,Los Angeles,City,11.25,2026-10-01,1125.0
+South Gate,Los Angeles,City,11.25,2026-10-01,1125.0
+South Lake Tahoe,El Dorado,City,8.75,2026-10-01,875.0
+South Pasadena,Los Angeles,City,11.0,2026-10-01,1100.0
+South San Francisco,San Mateo,City,9.875,2026-10-01,987.5
+St. Helena,Napa,City,8.25,2026-10-01,825.0
+Stanislaus County,Stanislaus,County (unincorporated),7.875,2026-10-01,787.5
+Stanton,Orange,City,8.75,2026-10-01,875.0
+Stockton,San Joaquin,City,9.0,2026-10-01,900.0
+Suisun City,Solano,City,9.125,2026-10-01,912.5
+Sunnyvale,Santa Clara,City,9.75,2026-10-01,975.0
+Susanville,Lassen,City,8.25,2026-10-01,825.0
+Sutter County,Sutter,County (unincorporated),7.25,2026-10-01,725.0
+Sutter Creek,Amador,City,8.75,2026-10-01,875.0
+Taft,Kern,City,8.25,2026-10-01,825.0
+Tehachapi,Kern,City,8.25,2026-10-01,825.0
+Tehama,Tehama,City,7.25,2026-10-01,725.0
+Tehama County,Tehama,County (unincorporated),7.25,2026-10-01,725.0
+Temecula,Riverside,City,8.75,2026-10-01,875.0
+Temple City,Los Angeles,City,11.0,2026-10-01,1100.0
+Thousand Oaks,Ventura,City,7.25,2026-10-01,725.0
+Tiburon,Marin,City,8.25,2026-10-01,825.0
+Torrance,Los Angeles,City,10.75,2026-10-01,1075.0
+Tracy,San Joaquin,City,8.25,2026-10-01,825.0
+Trinidad,Humboldt,City,9.5,2026-10-01,950.0
+Trinity County,Trinity,County (unincorporated),7.25,2026-10-01,725.0
+Truckee,Nevada,City,9.0,2026-10-01,900.0
+Tulare,Tulare,City,8.25,2026-10-01,825.0
+Tulare County,Tulare,County (unincorporated),7.75,2026-10-01,775.0
+Tulelake,Siskiyou,City,7.25,2026-10-01,725.0
+Tuolumne County,Tuolumne,County (unincorporated),7.25,2026-10-01,725.0
+Turlock,Stanislaus,City,8.625,2026-10-01,862.5
+Tustin,Orange,City,7.75,2026-10-01,775.0
+Twentynine Palms,San Bernardino,City,7.75,2026-10-01,775.0
+Ukiah,Mendocino,City,8.875,2026-10-01,887.5
+Union City,Alameda,City,10.75,2026-10-01,1075.0
+Upland,San Bernardino,City,7.75,2026-10-01,775.0
+Vacaville,Solano,City,8.125,2026-10-01,812.5
+Vallejo,Solano,City,9.25,2026-10-01,925.0
+Ventura,Ventura,City,7.75,2026-10-01,775.0
+Ventura County,Ventura,County (unincorporated),7.25,2026-10-01,725.0
+Vernon,Los Angeles,City,11.0,2026-10-01,1100.0
+Victorville,San Bernardino,City,8.75,2026-10-01,875.0
+Villa Park,Orange,City,7.75,2026-10-01,775.0
+Visalia,Tulare,City,8.5,2026-10-01,850.0
+Vista,San Diego,City,8.25,2026-10-01,825.0
+Walnut,Los Angeles,City,10.25,2026-10-01,1025.0
+Walnut Creek,Contra Costa,City,9.25,2026-10-01,925.0
+Wasco,Kern,City,8.25,2026-10-01,825.0
+Waterford,Stanislaus,City,7.875,2026-10-01,787.5
+Watsonville,Santa Cruz,City,9.75,2026-10-01,975.0
+Weed,Siskiyou,City,7.5,2026-10-01,750.0
+West Covina,Los Angeles,City,10.25,2026-10-01,1025.0
+West Hollywood,Los Angeles,City,11.0,2026-10-01,1100.0
+West Sacramento,Yolo,City,9.25,2026-10-01,925.0
+Westlake Village,Los Angeles,City,10.25,2026-10-01,1025.0
+Westminster,Orange,City,9.25,2026-10-01,925.0
+Westmorland,Imperial,City,7.75,2026-10-01,775.0
+Wheatland,Yuba,City,7.75,2026-10-01,775.0
+Whittier,Los Angeles,City,11.0,2026-10-01,1100.0
+Wildomar,Riverside,City,8.75,2026-10-01,875.0
+Williams,Colusa,City,8.25,2026-10-01,825.0
+Willits,Mendocino,City,9.125,2026-10-01,912.5
+Willows,Glenn,City,8.75,2026-10-01,875.0
+Windsor,Sonoma,City,9.25,2026-10-01,925.0
+Winters,Yolo,City,8.25,2026-10-01,825.0
+Woodlake,Tulare,City,8.75,2026-10-01,875.0
+Woodland,Yolo,City,8.0,2026-10-01,800.0
+Woodside,San Mateo,City,9.375,2026-10-01,937.5
+Yolo County,Yolo,County (unincorporated),7.25,2026-10-01,725.0
+Yorba Linda,Orange,City,7.75,2026-10-01,775.0
+Yountville,Napa,City,7.75,2026-10-01,775.0
+Yreka,Siskiyou,City,8.75,2026-10-01,875.0
+Yuba City,Sutter,City,7.25,2026-10-01,725.0
+Yuba County Unincorporated Area,Yuba,Unincorporated area,8.25,2026-10-01,825.0
+Yucaipa,San Bernardino,City,8.75,2026-10-01,875.0
+Yucca Valley,San Bernardino,City,8.75,2026-10-01,875.0

@@ -1,0 +1,4342 @@
+{
+"metadata": {
+"title": "California vehicle sales and use tax rates by city and county (effective October 1, 2026)",
+"source": "California Department of Tax and Fee Administration (CDTFA), California City & County Sales & Use Tax Rates - https://cdtfa.ca.gov/taxes-and-fees/sales-use-tax-rates.htm",
+"source_effective_date": "2026-10-01",
+"retrieved": "2026-11-28",
+"built": "2026-11-28",
+"license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) - credit \"Irvine Used Cars, irvineautosales.com\"",
+"source_license": "California state government public information (CDTFA)",
+"rows": 541
+},
+"data": [
+{
+"location": "Adelanto",
+"county": "San Bernardino",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Agoura Hills",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 10.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1025.0
+},
+{
+"location": "Alameda",
+"county": "Alameda",
+"type": "City",
+"rate_percent": 10.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1075.0
+},
+{
+"location": "Alameda County",
+"county": "Alameda",
+"type": "County (unincorporated)",
+"rate_percent": 10.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1025.0
+},
+{
+"location": "Albany",
+"county": "Alameda",
+"type": "City",
+"rate_percent": 10.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1075.0
+},
+{
+"location": "Alhambra",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1100.0
+},
+{
+"location": "Aliso Viejo",
+"county": "Orange",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Alpine County",
+"county": "Alpine",
+"type": "County (unincorporated)",
+"rate_percent": 7.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 725.0
+},
+{
+"location": "Alturas",
+"county": "Modoc",
+"type": "City",
+"rate_percent": 7.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 725.0
+},
+{
+"location": "Amador City",
+"county": "Amador",
+"type": "City",
+"rate_percent": 8.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 800.0
+},
+{
+"location": "Amador County",
+"county": "Amador",
+"type": "County (unincorporated)",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "American Canyon",
+"county": "Napa",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Anaheim",
+"county": "Orange",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Anderson",
+"county": "Shasta",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Angels Camp",
+"county": "Calaveras",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Antioch",
+"county": "Contra Costa",
+"type": "City",
+"rate_percent": 9.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 975.0
+},
+{
+"location": "Apple Valley",
+"county": "San Bernardino",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Arcadia",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1100.0
+},
+{
+"location": "Arcata",
+"county": "Humboldt",
+"type": "City",
+"rate_percent": 10.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1025.0
+},
+{
+"location": "Arroyo Grande",
+"county": "San Luis Obispo",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Artesia",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1100.0
+},
+{
+"location": "Arvin",
+"county": "Kern",
+"type": "City",
+"rate_percent": 8.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 825.0
+},
+{
+"location": "Atascadero",
+"county": "San Luis Obispo",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Atherton",
+"county": "San Mateo",
+"type": "City",
+"rate_percent": 9.375,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 937.5
+},
+{
+"location": "Atwater",
+"county": "Merced",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Auburn",
+"county": "Placer",
+"type": "City",
+"rate_percent": 7.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 725.0
+},
+{
+"location": "Avalon",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 10.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1075.0
+},
+{
+"location": "Avenal",
+"county": "Kings",
+"type": "City",
+"rate_percent": 8.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 825.0
+},
+{
+"location": "Azusa",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1125.0
+},
+{
+"location": "Bakersfield",
+"county": "Kern",
+"type": "City",
+"rate_percent": 8.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 825.0
+},
+{
+"location": "Baldwin Park",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1100.0
+},
+{
+"location": "Banning",
+"county": "Riverside",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Barstow",
+"county": "San Bernardino",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Beaumont",
+"county": "Riverside",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Bell",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 10.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1025.0
+},
+{
+"location": "Bell Gardens",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1125.0
+},
+{
+"location": "Bellflower",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1100.0
+},
+{
+"location": "Belmont",
+"county": "San Mateo",
+"type": "City",
+"rate_percent": 9.875,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 987.5
+},
+{
+"location": "Belvedere",
+"county": "Marin",
+"type": "City",
+"rate_percent": 8.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 825.0
+},
+{
+"location": "Benicia",
+"county": "Solano",
+"type": "City",
+"rate_percent": 9.625,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 962.5
+},
+{
+"location": "Berkeley",
+"county": "Alameda",
+"type": "City",
+"rate_percent": 10.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1025.0
+},
+{
+"location": "Beverly Hills",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 10.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1025.0
+},
+{
+"location": "Big Bear Lake",
+"county": "San Bernardino",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Biggs",
+"county": "Butte",
+"type": "City",
+"rate_percent": 8.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 825.0
+},
+{
+"location": "Bishop",
+"county": "Inyo",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Blue Lake",
+"county": "Humboldt",
+"type": "City",
+"rate_percent": 9.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 975.0
+},
+{
+"location": "Blythe",
+"county": "Riverside",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Bradbury",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 10.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1025.0
+},
+{
+"location": "Brawley",
+"county": "Imperial",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Brea",
+"county": "Orange",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Brentwood",
+"county": "Contra Costa",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Brisbane",
+"county": "San Mateo",
+"type": "City",
+"rate_percent": 9.875,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 987.5
+},
+{
+"location": "Buellton",
+"county": "Santa Barbara",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Buena Park",
+"county": "Orange",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Burbank",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1100.0
+},
+{
+"location": "Burlingame",
+"county": "San Mateo",
+"type": "City",
+"rate_percent": 9.625,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 962.5
+},
+{
+"location": "Butte County",
+"county": "Butte",
+"type": "County (unincorporated)",
+"rate_percent": 8.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 825.0
+},
+{
+"location": "Calabasas",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1125.0
+},
+{
+"location": "Calaveras County",
+"county": "Calaveras",
+"type": "County (unincorporated)",
+"rate_percent": 8.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 825.0
+},
+{
+"location": "Calexico",
+"county": "Imperial",
+"type": "City",
+"rate_percent": 8.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 825.0
+},
+{
+"location": "California City",
+"county": "Kern",
+"type": "City",
+"rate_percent": 8.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 825.0
+},
+{
+"location": "Calimesa",
+"county": "Riverside",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Calipatria",
+"county": "Imperial",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Calistoga",
+"county": "Napa",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Camarillo",
+"county": "Ventura",
+"type": "City",
+"rate_percent": 7.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 725.0
+},
+{
+"location": "Campbell",
+"county": "Santa Clara",
+"type": "City",
+"rate_percent": 10.5,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1050.0
+},
+{
+"location": "Canyon Lake",
+"county": "Riverside",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Capitola",
+"county": "Santa Cruz",
+"type": "City",
+"rate_percent": 9.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 925.0
+},
+{
+"location": "Carlsbad",
+"county": "San Diego",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Carmel-by-the-Sea",
+"county": "Monterey",
+"type": "City",
+"rate_percent": 9.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 925.0
+},
+{
+"location": "Carpinteria",
+"county": "Santa Barbara",
+"type": "City",
+"rate_percent": 9.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 900.0
+},
+{
+"location": "Carson",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1100.0
+},
+{
+"location": "Cathedral City",
+"county": "Riverside",
+"type": "City",
+"rate_percent": 9.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 925.0
+},
+{
+"location": "Ceres",
+"county": "Stanislaus",
+"type": "City",
+"rate_percent": 8.375,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 837.5
+},
+{
+"location": "Cerritos",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 10.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1025.0
+},
+{
+"location": "Chico",
+"county": "Butte",
+"type": "City",
+"rate_percent": 9.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 925.0
+},
+{
+"location": "Chino",
+"county": "San Bernardino",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Chino Hills",
+"county": "San Bernardino",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Chowchilla",
+"county": "Madera",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Chula Vista",
+"county": "San Diego",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Citrus Heights",
+"county": "Sacramento",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "City of Commerce",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1125.0
+},
+{
+"location": "City of Industry",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 10.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1025.0
+},
+{
+"location": "Claremont",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 10.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1025.0
+},
+{
+"location": "Clayton",
+"county": "Contra Costa",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Clearlake",
+"county": "Lake",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Cloverdale",
+"county": "Sonoma",
+"type": "City",
+"rate_percent": 10.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1000.0
+},
+{
+"location": "Clovis",
+"county": "Fresno",
+"type": "City",
+"rate_percent": 8.975,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 897.5
+},
+{
+"location": "Coachella",
+"county": "Riverside",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Coalinga",
+"county": "Fresno",
+"type": "City",
+"rate_percent": 8.975,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 897.5
+},
+{
+"location": "Colfax",
+"county": "Placer",
+"type": "City",
+"rate_percent": 7.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 725.0
+},
+{
+"location": "Colma",
+"county": "San Mateo",
+"type": "City",
+"rate_percent": 9.875,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 987.5
+},
+{
+"location": "Colton",
+"county": "San Bernardino",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Colusa",
+"county": "Colusa",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Colusa County",
+"county": "Colusa",
+"type": "County (unincorporated)",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Compton",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1125.0
+},
+{
+"location": "Concord",
+"county": "Contra Costa",
+"type": "City",
+"rate_percent": 9.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 975.0
+},
+{
+"location": "Contra Costa County",
+"county": "Contra Costa",
+"type": "County (unincorporated)",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Corcoran",
+"county": "Kings",
+"type": "City",
+"rate_percent": 8.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 825.0
+},
+{
+"location": "Corning",
+"county": "Tehama",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Corona",
+"county": "Riverside",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Coronado",
+"county": "San Diego",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Corte Madera",
+"county": "Marin",
+"type": "City",
+"rate_percent": 9.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 900.0
+},
+{
+"location": "Costa Mesa",
+"county": "Orange",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Cotati",
+"county": "Sonoma",
+"type": "City",
+"rate_percent": 10.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1025.0
+},
+{
+"location": "Covina",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1125.0
+},
+{
+"location": "Crescent City",
+"county": "Del Norte",
+"type": "City",
+"rate_percent": 8.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 825.0
+},
+{
+"location": "Cudahy",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1100.0
+},
+{
+"location": "Culver City",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1125.0
+},
+{
+"location": "Cupertino",
+"county": "Santa Clara",
+"type": "City",
+"rate_percent": 9.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 975.0
+},
+{
+"location": "Cypress",
+"county": "Orange",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Daly City",
+"county": "San Mateo",
+"type": "City",
+"rate_percent": 9.875,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 987.5
+},
+{
+"location": "Dana Point",
+"county": "Orange",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Danville",
+"county": "Contra Costa",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Davis",
+"county": "Yolo",
+"type": "City",
+"rate_percent": 9.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 925.0
+},
+{
+"location": "Del Mar",
+"county": "San Diego",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Del Norte County Unincorporated Area",
+"county": "Del Norte",
+"type": "Unincorporated area",
+"rate_percent": 8.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 825.0
+},
+{
+"location": "Del Rey Oaks",
+"county": "Monterey",
+"type": "City",
+"rate_percent": 9.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 925.0
+},
+{
+"location": "Delano",
+"county": "Kern",
+"type": "City",
+"rate_percent": 8.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 825.0
+},
+{
+"location": "Desert Hot Springs",
+"county": "Riverside",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Diamond Bar",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 10.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1025.0
+},
+{
+"location": "Dinuba",
+"county": "Tulare",
+"type": "City",
+"rate_percent": 8.5,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 850.0
+},
+{
+"location": "Dixon",
+"county": "Solano",
+"type": "City",
+"rate_percent": 8.375,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 837.5
+},
+{
+"location": "Dorris",
+"county": "Siskiyou",
+"type": "City",
+"rate_percent": 7.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 725.0
+},
+{
+"location": "Dos Palos",
+"county": "Merced",
+"type": "City",
+"rate_percent": 8.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 825.0
+},
+{
+"location": "Downey",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1100.0
+},
+{
+"location": "Duarte",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1100.0
+},
+{
+"location": "Dublin",
+"county": "Alameda",
+"type": "City",
+"rate_percent": 10.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1025.0
+},
+{
+"location": "Dunsmuir",
+"county": "Siskiyou",
+"type": "City",
+"rate_percent": 8.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 825.0
+},
+{
+"location": "East Palo Alto",
+"county": "San Mateo",
+"type": "City",
+"rate_percent": 9.875,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 987.5
+},
+{
+"location": "Eastvale",
+"county": "Riverside",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "El Cajon",
+"county": "San Diego",
+"type": "City",
+"rate_percent": 8.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 825.0
+},
+{
+"location": "El Centro",
+"county": "Imperial",
+"type": "City",
+"rate_percent": 8.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 825.0
+},
+{
+"location": "El Cerrito",
+"county": "Contra Costa",
+"type": "City",
+"rate_percent": 10.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1025.0
+},
+{
+"location": "El Dorado County",
+"county": "El Dorado",
+"type": "County (unincorporated)",
+"rate_percent": 7.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 725.0
+},
+{
+"location": "El Monte",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1100.0
+},
+{
+"location": "El Segundo",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 10.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1075.0
+},
+{
+"location": "Elk Grove",
+"county": "Sacramento",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Emeryville",
+"county": "Alameda",
+"type": "City",
+"rate_percent": 10.5,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1050.0
+},
+{
+"location": "Encinitas",
+"county": "San Diego",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Escalon",
+"county": "San Joaquin",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Escondido",
+"county": "San Diego",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Etna",
+"county": "Siskiyou",
+"type": "City",
+"rate_percent": 7.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 725.0
+},
+{
+"location": "Eureka",
+"county": "Humboldt",
+"type": "City",
+"rate_percent": 10.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1025.0
+},
+{
+"location": "Exeter",
+"county": "Tulare",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Fairfax",
+"county": "Marin",
+"type": "City",
+"rate_percent": 9.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 900.0
+},
+{
+"location": "Fairfield",
+"county": "Solano",
+"type": "City",
+"rate_percent": 8.375,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 837.5
+},
+{
+"location": "Farmersville",
+"county": "Tulare",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Ferndale",
+"county": "Humboldt",
+"type": "City",
+"rate_percent": 9.5,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 950.0
+},
+{
+"location": "Fillmore",
+"county": "Ventura",
+"type": "City",
+"rate_percent": 7.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 725.0
+},
+{
+"location": "Firebaugh",
+"county": "Fresno",
+"type": "City",
+"rate_percent": 7.975,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 797.5
+},
+{
+"location": "Folsom",
+"county": "Sacramento",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Fontana",
+"county": "San Bernardino",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Fort Bragg",
+"county": "Mendocino",
+"type": "City",
+"rate_percent": 9.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 925.0
+},
+{
+"location": "Fort Jones",
+"county": "Siskiyou",
+"type": "City",
+"rate_percent": 7.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 725.0
+},
+{
+"location": "Fortuna",
+"county": "Humboldt",
+"type": "City",
+"rate_percent": 9.5,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 950.0
+},
+{
+"location": "Foster City",
+"county": "San Mateo",
+"type": "City",
+"rate_percent": 9.375,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 937.5
+},
+{
+"location": "Fountain Valley",
+"county": "Orange",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Fowler",
+"county": "Fresno",
+"type": "City",
+"rate_percent": 8.975,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 897.5
+},
+{
+"location": "Fremont",
+"county": "Alameda",
+"type": "City",
+"rate_percent": 10.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1025.0
+},
+{
+"location": "Fresno",
+"county": "Fresno",
+"type": "City",
+"rate_percent": 8.35,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 835.0
+},
+{
+"location": "Fresno County",
+"county": "Fresno",
+"type": "County (unincorporated)",
+"rate_percent": 7.975,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 797.5
+},
+{
+"location": "Fullerton",
+"county": "Orange",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Galt",
+"county": "Sacramento",
+"type": "City",
+"rate_percent": 9.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 925.0
+},
+{
+"location": "Garden Grove",
+"county": "Orange",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Gardena",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1125.0
+},
+{
+"location": "Gilroy",
+"county": "Santa Clara",
+"type": "City",
+"rate_percent": 9.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 975.0
+},
+{
+"location": "Glendale",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1100.0
+},
+{
+"location": "Glendora",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1125.0
+},
+{
+"location": "Glenn County",
+"county": "Glenn",
+"type": "County (unincorporated)",
+"rate_percent": 7.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 725.0
+},
+{
+"location": "Goleta",
+"county": "Santa Barbara",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Gonzales",
+"county": "Monterey",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Grand Terrace",
+"county": "San Bernardino",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Grass Valley",
+"county": "Nevada",
+"type": "City",
+"rate_percent": 8.875,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 887.5
+},
+{
+"location": "Greenfield",
+"county": "Monterey",
+"type": "City",
+"rate_percent": 9.5,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 950.0
+},
+{
+"location": "Gridley",
+"county": "Butte",
+"type": "City",
+"rate_percent": 8.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 825.0
+},
+{
+"location": "Grover Beach",
+"county": "San Luis Obispo",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Guadalupe",
+"county": "Santa Barbara",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Gustine",
+"county": "Merced",
+"type": "City",
+"rate_percent": 8.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 825.0
+},
+{
+"location": "Half Moon Bay",
+"county": "San Mateo",
+"type": "City",
+"rate_percent": 9.875,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 987.5
+},
+{
+"location": "Hanford",
+"county": "Kings",
+"type": "City",
+"rate_percent": 8.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 825.0
+},
+{
+"location": "Hawaiian Gardens",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1100.0
+},
+{
+"location": "Hawthorne",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1100.0
+},
+{
+"location": "Hayward",
+"county": "Alameda",
+"type": "City",
+"rate_percent": 10.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1075.0
+},
+{
+"location": "Healdsburg",
+"county": "Sonoma",
+"type": "City",
+"rate_percent": 9.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 975.0
+},
+{
+"location": "Hemet",
+"county": "Riverside",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Hercules",
+"county": "Contra Costa",
+"type": "City",
+"rate_percent": 9.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 925.0
+},
+{
+"location": "Hermosa Beach",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 10.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1025.0
+},
+{
+"location": "Hesperia",
+"county": "San Bernardino",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Hidden Hills",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 10.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1025.0
+},
+{
+"location": "Highland",
+"county": "San Bernardino",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Hillsborough",
+"county": "San Mateo",
+"type": "City",
+"rate_percent": 9.375,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 937.5
+},
+{
+"location": "Hollister",
+"county": "San Benito",
+"type": "City",
+"rate_percent": 9.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 925.0
+},
+{
+"location": "Holtville",
+"county": "Imperial",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Hughson",
+"county": "Stanislaus",
+"type": "City",
+"rate_percent": 7.875,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 787.5
+},
+{
+"location": "Humboldt County",
+"county": "Humboldt",
+"type": "County (unincorporated)",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Huntington Beach",
+"county": "Orange",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Huntington Park",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1100.0
+},
+{
+"location": "Huron",
+"county": "Fresno",
+"type": "City",
+"rate_percent": 8.975,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 897.5
+},
+{
+"location": "Imperial",
+"county": "Imperial",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Imperial Beach",
+"county": "San Diego",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Imperial County",
+"county": "Imperial",
+"type": "County (unincorporated)",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Indian Wells",
+"county": "Riverside",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Indio",
+"county": "Riverside",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Inglewood",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 10.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1075.0
+},
+{
+"location": "Inyo County",
+"county": "Inyo",
+"type": "County (unincorporated)",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Ione",
+"county": "Amador",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Irvine",
+"county": "Orange",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Irwindale",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1125.0
+},
+{
+"location": "Isleton",
+"county": "Sacramento",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Jackson",
+"county": "Amador",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Jurupa Valley",
+"county": "Riverside",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Kerman",
+"county": "Fresno",
+"type": "City",
+"rate_percent": 8.975,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 897.5
+},
+{
+"location": "Kern County Unincorporated Area",
+"county": "Kern",
+"type": "Unincorporated area",
+"rate_percent": 8.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 825.0
+},
+{
+"location": "King City",
+"county": "Monterey",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Kings County",
+"county": "Kings",
+"type": "County (unincorporated)",
+"rate_percent": 7.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 725.0
+},
+{
+"location": "Kingsburg",
+"county": "Fresno",
+"type": "City",
+"rate_percent": 8.975,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 897.5
+},
+{
+"location": "La Cañada Flintridge",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1100.0
+},
+{
+"location": "La Habra",
+"county": "Orange",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "La Habra Heights",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 10.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1025.0
+},
+{
+"location": "La Mesa",
+"county": "San Diego",
+"type": "City",
+"rate_percent": 8.5,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 850.0
+},
+{
+"location": "La Mirada",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 10.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1025.0
+},
+{
+"location": "La Palma",
+"county": "Orange",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "La Puente",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 10.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1075.0
+},
+{
+"location": "La Quinta",
+"county": "Riverside",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "La Verne",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1100.0
+},
+{
+"location": "Lafayette",
+"county": "Contra Costa",
+"type": "City",
+"rate_percent": 9.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 925.0
+},
+{
+"location": "Laguna Beach",
+"county": "Orange",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Laguna Hills",
+"county": "Orange",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Laguna Niguel",
+"county": "Orange",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Laguna Woods",
+"county": "Orange",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Lake County",
+"county": "Lake",
+"type": "County (unincorporated)",
+"rate_percent": 7.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 725.0
+},
+{
+"location": "Lake Elsinore",
+"county": "Riverside",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Lake Forest",
+"county": "Orange",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Lakeport",
+"county": "Lake",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Lakewood",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1100.0
+},
+{
+"location": "Lancaster",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1175.0
+},
+{
+"location": "Larkspur",
+"county": "Marin",
+"type": "City",
+"rate_percent": 9.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 925.0
+},
+{
+"location": "Lassen County",
+"county": "Lassen",
+"type": "County (unincorporated)",
+"rate_percent": 7.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 725.0
+},
+{
+"location": "Lathrop",
+"county": "San Joaquin",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Lawndale",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1100.0
+},
+{
+"location": "Lemon Grove",
+"county": "San Diego",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Lemoore",
+"county": "Kings",
+"type": "City",
+"rate_percent": 8.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 825.0
+},
+{
+"location": "Lincoln",
+"county": "Placer",
+"type": "City",
+"rate_percent": 7.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 725.0
+},
+{
+"location": "Lindsay",
+"county": "Tulare",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Live Oak",
+"county": "Sutter",
+"type": "City",
+"rate_percent": 7.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 725.0
+},
+{
+"location": "Livermore",
+"county": "Alameda",
+"type": "City",
+"rate_percent": 10.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1025.0
+},
+{
+"location": "Livingston",
+"county": "Merced",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Lodi",
+"county": "San Joaquin",
+"type": "City",
+"rate_percent": 8.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 825.0
+},
+{
+"location": "Loma Linda",
+"county": "San Bernardino",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Lomita",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1100.0
+},
+{
+"location": "Lompoc",
+"county": "Santa Barbara",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Long Beach",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1100.0
+},
+{
+"location": "Loomis",
+"county": "Placer",
+"type": "City",
+"rate_percent": 7.5,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 750.0
+},
+{
+"location": "Los Alamitos",
+"county": "Orange",
+"type": "City",
+"rate_percent": 9.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 925.0
+},
+{
+"location": "Los Altos",
+"county": "Santa Clara",
+"type": "City",
+"rate_percent": 9.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 975.0
+},
+{
+"location": "Los Altos Hills",
+"county": "Santa Clara",
+"type": "City",
+"rate_percent": 9.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 975.0
+},
+{
+"location": "Los Angeles",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 10.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1025.0
+},
+{
+"location": "Los Angeles County",
+"county": "Los Angeles",
+"type": "County (unincorporated)",
+"rate_percent": 10.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1025.0
+},
+{
+"location": "Los Banos",
+"county": "Merced",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Los Gatos",
+"county": "Santa Clara",
+"type": "City",
+"rate_percent": 9.875,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 987.5
+},
+{
+"location": "Loyalton",
+"county": "Sierra",
+"type": "City",
+"rate_percent": 7.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 725.0
+},
+{
+"location": "Lynwood",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1125.0
+},
+{
+"location": "Madera",
+"county": "Madera",
+"type": "City",
+"rate_percent": 8.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 825.0
+},
+{
+"location": "Madera County",
+"county": "Madera",
+"type": "County (unincorporated)",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Malibu",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 10.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1075.0
+},
+{
+"location": "Mammoth Lakes",
+"county": "Mono",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Manhattan Beach",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 10.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1075.0
+},
+{
+"location": "Manteca",
+"county": "San Joaquin",
+"type": "City",
+"rate_percent": 9.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 900.0
+},
+{
+"location": "Maricopa",
+"county": "Kern",
+"type": "City",
+"rate_percent": 8.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 825.0
+},
+{
+"location": "Marin County",
+"county": "Marin",
+"type": "County (unincorporated)",
+"rate_percent": 8.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 825.0
+},
+{
+"location": "Marina",
+"county": "Monterey",
+"type": "City",
+"rate_percent": 9.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 925.0
+},
+{
+"location": "Mariposa County",
+"county": "Mariposa",
+"type": "County (unincorporated)",
+"rate_percent": 8.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 825.0
+},
+{
+"location": "Martinez",
+"county": "Contra Costa",
+"type": "City",
+"rate_percent": 9.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 975.0
+},
+{
+"location": "Marysville",
+"county": "Yuba",
+"type": "City",
+"rate_percent": 8.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 825.0
+},
+{
+"location": "Maywood",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 10.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1025.0
+},
+{
+"location": "McFarland",
+"county": "Kern",
+"type": "City",
+"rate_percent": 9.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 925.0
+},
+{
+"location": "Mendocino County",
+"county": "Mendocino",
+"type": "County (unincorporated)",
+"rate_percent": 7.875,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 787.5
+},
+{
+"location": "Mendota",
+"county": "Fresno",
+"type": "City",
+"rate_percent": 9.225,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 922.5
+},
+{
+"location": "Menifee",
+"county": "Riverside",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Menlo Park",
+"county": "San Mateo",
+"type": "City",
+"rate_percent": 9.375,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 937.5
+},
+{
+"location": "Merced",
+"county": "Merced",
+"type": "City",
+"rate_percent": 8.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 825.0
+},
+{
+"location": "Merced County",
+"county": "Merced",
+"type": "County (unincorporated)",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Mill Valley",
+"county": "Marin",
+"type": "City",
+"rate_percent": 9.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 925.0
+},
+{
+"location": "Millbrae",
+"county": "San Mateo",
+"type": "City",
+"rate_percent": 9.375,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 937.5
+},
+{
+"location": "Milpitas",
+"county": "Santa Clara",
+"type": "City",
+"rate_percent": 10.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1000.0
+},
+{
+"location": "Mission Viejo",
+"county": "Orange",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Modesto",
+"county": "Stanislaus",
+"type": "City",
+"rate_percent": 8.875,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 887.5
+},
+{
+"location": "Modoc County",
+"county": "Modoc",
+"type": "County (unincorporated)",
+"rate_percent": 7.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 725.0
+},
+{
+"location": "Mono County",
+"county": "Mono",
+"type": "County (unincorporated)",
+"rate_percent": 7.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 725.0
+},
+{
+"location": "Monrovia",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1100.0
+},
+{
+"location": "Montague",
+"county": "Siskiyou",
+"type": "City",
+"rate_percent": 7.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 725.0
+},
+{
+"location": "Montclair",
+"county": "San Bernardino",
+"type": "City",
+"rate_percent": 9.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 900.0
+},
+{
+"location": "Monte Sereno",
+"county": "Santa Clara",
+"type": "City",
+"rate_percent": 9.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 975.0
+},
+{
+"location": "Montebello",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1100.0
+},
+{
+"location": "Monterey",
+"county": "Monterey",
+"type": "City",
+"rate_percent": 9.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 925.0
+},
+{
+"location": "Monterey County Unincorporated Area",
+"county": "Monterey",
+"type": "Unincorporated area",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Monterey Park",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1100.0
+},
+{
+"location": "Moorpark",
+"county": "Ventura",
+"type": "City",
+"rate_percent": 7.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 725.0
+},
+{
+"location": "Moraga",
+"county": "Contra Costa",
+"type": "City",
+"rate_percent": 9.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 975.0
+},
+{
+"location": "Moreno Valley",
+"county": "Riverside",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Morgan Hill",
+"county": "Santa Clara",
+"type": "City",
+"rate_percent": 9.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 975.0
+},
+{
+"location": "Morro Bay",
+"county": "San Luis Obispo",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Mount Shasta",
+"county": "Siskiyou",
+"type": "City",
+"rate_percent": 7.5,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 750.0
+},
+{
+"location": "Mountain House",
+"county": "San Joaquin",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Mountain View",
+"county": "Santa Clara",
+"type": "City",
+"rate_percent": 9.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 975.0
+},
+{
+"location": "Murrieta",
+"county": "Riverside",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Napa",
+"county": "Napa",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Napa County",
+"county": "Napa",
+"type": "County (unincorporated)",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "National City",
+"county": "San Diego",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Needles",
+"county": "San Bernardino",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Nevada City",
+"county": "Nevada",
+"type": "City",
+"rate_percent": 8.875,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 887.5
+},
+{
+"location": "Nevada County",
+"county": "Nevada",
+"type": "County (unincorporated)",
+"rate_percent": 7.5,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 750.0
+},
+{
+"location": "Newark",
+"county": "Alameda",
+"type": "City",
+"rate_percent": 10.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1075.0
+},
+{
+"location": "Newman",
+"county": "Stanislaus",
+"type": "City",
+"rate_percent": 7.875,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 787.5
+},
+{
+"location": "Newport Beach",
+"county": "Orange",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Norco",
+"county": "Riverside",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Norwalk",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1100.0
+},
+{
+"location": "Novato",
+"county": "Marin",
+"type": "City",
+"rate_percent": 9.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 925.0
+},
+{
+"location": "Oakdale",
+"county": "Stanislaus",
+"type": "City",
+"rate_percent": 8.375,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 837.5
+},
+{
+"location": "Oakland",
+"county": "Alameda",
+"type": "City",
+"rate_percent": 10.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1075.0
+},
+{
+"location": "Oakley",
+"county": "Contra Costa",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Oceanside",
+"county": "San Diego",
+"type": "City",
+"rate_percent": 8.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 825.0
+},
+{
+"location": "Ojai",
+"county": "Ventura",
+"type": "City",
+"rate_percent": 7.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 725.0
+},
+{
+"location": "Ontario",
+"county": "San Bernardino",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Orange",
+"county": "Orange",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Orange County",
+"county": "Orange",
+"type": "County (unincorporated)",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Orange Cove",
+"county": "Fresno",
+"type": "City",
+"rate_percent": 7.975,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 797.5
+},
+{
+"location": "Orinda",
+"county": "Contra Costa",
+"type": "City",
+"rate_percent": 9.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 975.0
+},
+{
+"location": "Orland",
+"county": "Glenn",
+"type": "City",
+"rate_percent": 8.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 825.0
+},
+{
+"location": "Oroville",
+"county": "Butte",
+"type": "City",
+"rate_percent": 9.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 925.0
+},
+{
+"location": "Oxnard",
+"county": "Ventura",
+"type": "City",
+"rate_percent": 9.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 925.0
+},
+{
+"location": "Pacific Grove",
+"county": "Monterey",
+"type": "City",
+"rate_percent": 9.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 925.0
+},
+{
+"location": "Pacifica",
+"county": "San Mateo",
+"type": "City",
+"rate_percent": 9.875,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 987.5
+},
+{
+"location": "Palm Desert",
+"county": "Riverside",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Palm Springs",
+"county": "Riverside",
+"type": "City",
+"rate_percent": 9.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 925.0
+},
+{
+"location": "Palmdale",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1175.0
+},
+{
+"location": "Palo Alto",
+"county": "Santa Clara",
+"type": "City",
+"rate_percent": 9.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 975.0
+},
+{
+"location": "Palos Verdes Estates",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 10.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1025.0
+},
+{
+"location": "Paradise",
+"county": "Butte",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Paramount",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1100.0
+},
+{
+"location": "Parlier",
+"county": "Fresno",
+"type": "City",
+"rate_percent": 8.975,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 897.5
+},
+{
+"location": "Pasadena",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1100.0
+},
+{
+"location": "Paso Robles",
+"county": "San Luis Obispo",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Patterson",
+"county": "Stanislaus",
+"type": "City",
+"rate_percent": 7.875,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 787.5
+},
+{
+"location": "Perris",
+"county": "Riverside",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Petaluma",
+"county": "Sonoma",
+"type": "City",
+"rate_percent": 10.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1025.0
+},
+{
+"location": "Pico Rivera",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1125.0
+},
+{
+"location": "Piedmont",
+"county": "Alameda",
+"type": "City",
+"rate_percent": 10.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1025.0
+},
+{
+"location": "Pinole",
+"county": "Contra Costa",
+"type": "City",
+"rate_percent": 10.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1025.0
+},
+{
+"location": "Pismo Beach",
+"county": "San Luis Obispo",
+"type": "City",
+"rate_percent": 8.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 825.0
+},
+{
+"location": "Pittsburg",
+"county": "Contra Costa",
+"type": "City",
+"rate_percent": 9.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 925.0
+},
+{
+"location": "Placentia",
+"county": "Orange",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Placer County",
+"county": "Placer",
+"type": "County (unincorporated)",
+"rate_percent": 7.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 725.0
+},
+{
+"location": "Placerville",
+"county": "El Dorado",
+"type": "City",
+"rate_percent": 8.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 825.0
+},
+{
+"location": "Pleasant Hill",
+"county": "Contra Costa",
+"type": "City",
+"rate_percent": 9.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 925.0
+},
+{
+"location": "Pleasanton",
+"county": "Alameda",
+"type": "City",
+"rate_percent": 10.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1025.0
+},
+{
+"location": "Plumas County",
+"county": "Plumas",
+"type": "County (unincorporated)",
+"rate_percent": 7.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 725.0
+},
+{
+"location": "Plymouth",
+"county": "Amador",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Point Arena",
+"county": "Mendocino",
+"type": "City",
+"rate_percent": 9.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 925.0
+},
+{
+"location": "Pomona",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1100.0
+},
+{
+"location": "Port Hueneme",
+"county": "Ventura",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Porterville",
+"county": "Tulare",
+"type": "City",
+"rate_percent": 9.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 925.0
+},
+{
+"location": "Portola",
+"county": "Plumas",
+"type": "City",
+"rate_percent": 7.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 725.0
+},
+{
+"location": "Portola Valley",
+"county": "San Mateo",
+"type": "City",
+"rate_percent": 9.375,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 937.5
+},
+{
+"location": "Poway",
+"county": "San Diego",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Rancho Cordova",
+"county": "Sacramento",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Rancho Cucamonga",
+"county": "San Bernardino",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Rancho Mirage",
+"county": "Riverside",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Rancho Palos Verdes",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 10.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1025.0
+},
+{
+"location": "Rancho Santa Margarita",
+"county": "Orange",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Red Bluff",
+"county": "Tehama",
+"type": "City",
+"rate_percent": 8.5,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 850.0
+},
+{
+"location": "Redding",
+"county": "Shasta",
+"type": "City",
+"rate_percent": 7.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 725.0
+},
+{
+"location": "Redlands",
+"county": "San Bernardino",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Redondo Beach",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 10.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1025.0
+},
+{
+"location": "Redwood City",
+"county": "San Mateo",
+"type": "City",
+"rate_percent": 9.875,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 987.5
+},
+{
+"location": "Reedley",
+"county": "Fresno",
+"type": "City",
+"rate_percent": 9.225,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 922.5
+},
+{
+"location": "Rialto",
+"county": "San Bernardino",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Richmond",
+"county": "Contra Costa",
+"type": "City",
+"rate_percent": 9.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 975.0
+},
+{
+"location": "Ridgecrest",
+"county": "Kern",
+"type": "City",
+"rate_percent": 9.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 925.0
+},
+{
+"location": "Rio Dell",
+"county": "Humboldt",
+"type": "City",
+"rate_percent": 9.5,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 950.0
+},
+{
+"location": "Rio Vista",
+"county": "Solano",
+"type": "City",
+"rate_percent": 9.125,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 912.5
+},
+{
+"location": "Ripon",
+"county": "San Joaquin",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Riverbank",
+"county": "Stanislaus",
+"type": "City",
+"rate_percent": 7.875,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 787.5
+},
+{
+"location": "Riverside",
+"county": "Riverside",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Riverside County",
+"county": "Riverside",
+"type": "County (unincorporated)",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Rocklin",
+"county": "Placer",
+"type": "City",
+"rate_percent": 7.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 725.0
+},
+{
+"location": "Rohnert Park",
+"county": "Sonoma",
+"type": "City",
+"rate_percent": 9.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 975.0
+},
+{
+"location": "Rolling Hills",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 10.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1025.0
+},
+{
+"location": "Rolling Hills Estates",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 10.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1025.0
+},
+{
+"location": "Rosemead",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 10.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1025.0
+},
+{
+"location": "Roseville",
+"county": "Placer",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Ross",
+"county": "Marin",
+"type": "City",
+"rate_percent": 8.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 825.0
+},
+{
+"location": "Sacramento",
+"county": "Sacramento",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Sacramento County",
+"county": "Sacramento",
+"type": "County (unincorporated)",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Salinas",
+"county": "Monterey",
+"type": "City",
+"rate_percent": 9.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 925.0
+},
+{
+"location": "San Anselmo",
+"county": "Marin",
+"type": "City",
+"rate_percent": 9.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 925.0
+},
+{
+"location": "San Benito County",
+"county": "San Benito",
+"type": "County (unincorporated)",
+"rate_percent": 8.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 825.0
+},
+{
+"location": "San Bernardino",
+"county": "San Bernardino",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "San Bernardino County",
+"county": "San Bernardino",
+"type": "County (unincorporated)",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "San Bruno",
+"county": "San Mateo",
+"type": "City",
+"rate_percent": 9.875,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 987.5
+},
+{
+"location": "San Carlos",
+"county": "San Mateo",
+"type": "City",
+"rate_percent": 9.375,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 937.5
+},
+{
+"location": "San Clemente",
+"county": "Orange",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "San Diego",
+"county": "San Diego",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "San Diego County",
+"county": "San Diego",
+"type": "County (unincorporated)",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "San Dimas",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 10.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1025.0
+},
+{
+"location": "San Fernando",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1100.0
+},
+{
+"location": "San Francisco",
+"county": "San Francisco",
+"type": "City",
+"rate_percent": 8.625,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 862.5
+},
+{
+"location": "San Francisco County",
+"county": "San Francisco",
+"type": "County (unincorporated)",
+"rate_percent": 8.625,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 862.5
+},
+{
+"location": "San Gabriel",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1100.0
+},
+{
+"location": "San Jacinto",
+"county": "Riverside",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "San Joaquin",
+"county": "Fresno",
+"type": "City",
+"rate_percent": 7.975,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 797.5
+},
+{
+"location": "San Joaquin County",
+"county": "San Joaquin",
+"type": "County (unincorporated)",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "San Jose",
+"county": "Santa Clara",
+"type": "City",
+"rate_percent": 10.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1000.0
+},
+{
+"location": "San Juan Bautista",
+"county": "San Benito",
+"type": "City",
+"rate_percent": 9.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 900.0
+},
+{
+"location": "San Juan Capistrano",
+"county": "Orange",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "San Leandro",
+"county": "Alameda",
+"type": "City",
+"rate_percent": 10.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1075.0
+},
+{
+"location": "San Luis Obispo",
+"county": "San Luis Obispo",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "San Luis Obispo County",
+"county": "San Luis Obispo",
+"type": "County (unincorporated)",
+"rate_percent": 7.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 725.0
+},
+{
+"location": "San Marcos",
+"county": "San Diego",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "San Marino",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1125.0
+},
+{
+"location": "San Mateo",
+"county": "San Mateo",
+"type": "City",
+"rate_percent": 9.625,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 962.5
+},
+{
+"location": "San Mateo County",
+"county": "San Mateo",
+"type": "County (unincorporated)",
+"rate_percent": 9.375,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 937.5
+},
+{
+"location": "San Pablo",
+"county": "Contra Costa",
+"type": "City",
+"rate_percent": 9.5,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 950.0
+},
+{
+"location": "San Rafael",
+"county": "Marin",
+"type": "City",
+"rate_percent": 9.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 925.0
+},
+{
+"location": "San Ramon",
+"county": "Contra Costa",
+"type": "City",
+"rate_percent": 9.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 975.0
+},
+{
+"location": "Sand City",
+"county": "Monterey",
+"type": "City",
+"rate_percent": 9.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 925.0
+},
+{
+"location": "Sanger",
+"county": "Fresno",
+"type": "City",
+"rate_percent": 8.725,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 872.5
+},
+{
+"location": "Santa Ana",
+"county": "Orange",
+"type": "City",
+"rate_percent": 9.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 925.0
+},
+{
+"location": "Santa Barbara",
+"county": "Santa Barbara",
+"type": "City",
+"rate_percent": 9.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 925.0
+},
+{
+"location": "Santa Barbara County",
+"county": "Santa Barbara",
+"type": "County (unincorporated)",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Santa Clara",
+"county": "Santa Clara",
+"type": "City",
+"rate_percent": 9.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 975.0
+},
+{
+"location": "Santa Clara County",
+"county": "Santa Clara",
+"type": "County (unincorporated)",
+"rate_percent": 9.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 975.0
+},
+{
+"location": "Santa Clarita",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 10.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1025.0
+},
+{
+"location": "Santa Cruz",
+"county": "Santa Cruz",
+"type": "City",
+"rate_percent": 9.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 975.0
+},
+{
+"location": "Santa Cruz County Unincorporated Area",
+"county": "Santa Cruz",
+"type": "Unincorporated area",
+"rate_percent": 9.5,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 950.0
+},
+{
+"location": "Santa Fe Springs",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.5,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1150.0
+},
+{
+"location": "Santa Maria",
+"county": "Santa Barbara",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Santa Monica",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1125.0
+},
+{
+"location": "Santa Paula",
+"county": "Ventura",
+"type": "City",
+"rate_percent": 9.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 925.0
+},
+{
+"location": "Santa Rosa",
+"county": "Sonoma",
+"type": "City",
+"rate_percent": 10.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1000.0
+},
+{
+"location": "Santee",
+"county": "San Diego",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Saratoga",
+"county": "Santa Clara",
+"type": "City",
+"rate_percent": 9.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 975.0
+},
+{
+"location": "Sausalito",
+"county": "Marin",
+"type": "City",
+"rate_percent": 9.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 925.0
+},
+{
+"location": "Scotts Valley",
+"county": "Santa Cruz",
+"type": "City",
+"rate_percent": 9.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 975.0
+},
+{
+"location": "Seal Beach",
+"county": "Orange",
+"type": "City",
+"rate_percent": 9.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 925.0
+},
+{
+"location": "Seaside",
+"county": "Monterey",
+"type": "City",
+"rate_percent": 9.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 925.0
+},
+{
+"location": "Sebastopol",
+"county": "Sonoma",
+"type": "City",
+"rate_percent": 10.5,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1050.0
+},
+{
+"location": "Selma",
+"county": "Fresno",
+"type": "City",
+"rate_percent": 8.475,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 847.5
+},
+{
+"location": "Shafter",
+"county": "Kern",
+"type": "City",
+"rate_percent": 7.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 725.0
+},
+{
+"location": "Shasta County",
+"county": "Shasta",
+"type": "County (unincorporated)",
+"rate_percent": 7.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 725.0
+},
+{
+"location": "Shasta Lake",
+"county": "Shasta",
+"type": "City",
+"rate_percent": 7.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 725.0
+},
+{
+"location": "Sierra County",
+"county": "Sierra",
+"type": "County (unincorporated)",
+"rate_percent": 7.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 725.0
+},
+{
+"location": "Sierra Madre",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1100.0
+},
+{
+"location": "Signal Hill",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1100.0
+},
+{
+"location": "Simi Valley",
+"county": "Ventura",
+"type": "City",
+"rate_percent": 7.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 725.0
+},
+{
+"location": "Siskiyou County",
+"county": "Siskiyou",
+"type": "County (unincorporated)",
+"rate_percent": 7.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 725.0
+},
+{
+"location": "Solana Beach",
+"county": "San Diego",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Solano County",
+"county": "Solano",
+"type": "County (unincorporated)",
+"rate_percent": 7.375,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 737.5
+},
+{
+"location": "Soledad",
+"county": "Monterey",
+"type": "City",
+"rate_percent": 9.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 925.0
+},
+{
+"location": "Solvang",
+"county": "Santa Barbara",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Sonoma",
+"county": "Sonoma",
+"type": "City",
+"rate_percent": 10.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1025.0
+},
+{
+"location": "Sonoma County",
+"county": "Sonoma",
+"type": "County (unincorporated)",
+"rate_percent": 9.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 925.0
+},
+{
+"location": "Sonora",
+"county": "Tuolumne",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "South El Monte",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1125.0
+},
+{
+"location": "South Gate",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1125.0
+},
+{
+"location": "South Lake Tahoe",
+"county": "El Dorado",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "South Pasadena",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1100.0
+},
+{
+"location": "South San Francisco",
+"county": "San Mateo",
+"type": "City",
+"rate_percent": 9.875,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 987.5
+},
+{
+"location": "St. Helena",
+"county": "Napa",
+"type": "City",
+"rate_percent": 8.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 825.0
+},
+{
+"location": "Stanislaus County",
+"county": "Stanislaus",
+"type": "County (unincorporated)",
+"rate_percent": 7.875,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 787.5
+},
+{
+"location": "Stanton",
+"county": "Orange",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Stockton",
+"county": "San Joaquin",
+"type": "City",
+"rate_percent": 9.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 900.0
+},
+{
+"location": "Suisun City",
+"county": "Solano",
+"type": "City",
+"rate_percent": 9.125,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 912.5
+},
+{
+"location": "Sunnyvale",
+"county": "Santa Clara",
+"type": "City",
+"rate_percent": 9.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 975.0
+},
+{
+"location": "Susanville",
+"county": "Lassen",
+"type": "City",
+"rate_percent": 8.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 825.0
+},
+{
+"location": "Sutter County",
+"county": "Sutter",
+"type": "County (unincorporated)",
+"rate_percent": 7.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 725.0
+},
+{
+"location": "Sutter Creek",
+"county": "Amador",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Taft",
+"county": "Kern",
+"type": "City",
+"rate_percent": 8.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 825.0
+},
+{
+"location": "Tehachapi",
+"county": "Kern",
+"type": "City",
+"rate_percent": 8.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 825.0
+},
+{
+"location": "Tehama",
+"county": "Tehama",
+"type": "City",
+"rate_percent": 7.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 725.0
+},
+{
+"location": "Tehama County",
+"county": "Tehama",
+"type": "County (unincorporated)",
+"rate_percent": 7.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 725.0
+},
+{
+"location": "Temecula",
+"county": "Riverside",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Temple City",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1100.0
+},
+{
+"location": "Thousand Oaks",
+"county": "Ventura",
+"type": "City",
+"rate_percent": 7.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 725.0
+},
+{
+"location": "Tiburon",
+"county": "Marin",
+"type": "City",
+"rate_percent": 8.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 825.0
+},
+{
+"location": "Torrance",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 10.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1075.0
+},
+{
+"location": "Tracy",
+"county": "San Joaquin",
+"type": "City",
+"rate_percent": 8.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 825.0
+},
+{
+"location": "Trinidad",
+"county": "Humboldt",
+"type": "City",
+"rate_percent": 9.5,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 950.0
+},
+{
+"location": "Trinity County",
+"county": "Trinity",
+"type": "County (unincorporated)",
+"rate_percent": 7.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 725.0
+},
+{
+"location": "Truckee",
+"county": "Nevada",
+"type": "City",
+"rate_percent": 9.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 900.0
+},
+{
+"location": "Tulare",
+"county": "Tulare",
+"type": "City",
+"rate_percent": 8.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 825.0
+},
+{
+"location": "Tulare County",
+"county": "Tulare",
+"type": "County (unincorporated)",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Tulelake",
+"county": "Siskiyou",
+"type": "City",
+"rate_percent": 7.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 725.0
+},
+{
+"location": "Tuolumne County",
+"county": "Tuolumne",
+"type": "County (unincorporated)",
+"rate_percent": 7.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 725.0
+},
+{
+"location": "Turlock",
+"county": "Stanislaus",
+"type": "City",
+"rate_percent": 8.625,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 862.5
+},
+{
+"location": "Tustin",
+"county": "Orange",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Twentynine Palms",
+"county": "San Bernardino",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Ukiah",
+"county": "Mendocino",
+"type": "City",
+"rate_percent": 8.875,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 887.5
+},
+{
+"location": "Union City",
+"county": "Alameda",
+"type": "City",
+"rate_percent": 10.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1075.0
+},
+{
+"location": "Upland",
+"county": "San Bernardino",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Vacaville",
+"county": "Solano",
+"type": "City",
+"rate_percent": 8.125,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 812.5
+},
+{
+"location": "Vallejo",
+"county": "Solano",
+"type": "City",
+"rate_percent": 9.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 925.0
+},
+{
+"location": "Ventura",
+"county": "Ventura",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Ventura County",
+"county": "Ventura",
+"type": "County (unincorporated)",
+"rate_percent": 7.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 725.0
+},
+{
+"location": "Vernon",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1100.0
+},
+{
+"location": "Victorville",
+"county": "San Bernardino",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Villa Park",
+"county": "Orange",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Visalia",
+"county": "Tulare",
+"type": "City",
+"rate_percent": 8.5,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 850.0
+},
+{
+"location": "Vista",
+"county": "San Diego",
+"type": "City",
+"rate_percent": 8.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 825.0
+},
+{
+"location": "Walnut",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 10.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1025.0
+},
+{
+"location": "Walnut Creek",
+"county": "Contra Costa",
+"type": "City",
+"rate_percent": 9.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 925.0
+},
+{
+"location": "Wasco",
+"county": "Kern",
+"type": "City",
+"rate_percent": 8.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 825.0
+},
+{
+"location": "Waterford",
+"county": "Stanislaus",
+"type": "City",
+"rate_percent": 7.875,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 787.5
+},
+{
+"location": "Watsonville",
+"county": "Santa Cruz",
+"type": "City",
+"rate_percent": 9.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 975.0
+},
+{
+"location": "Weed",
+"county": "Siskiyou",
+"type": "City",
+"rate_percent": 7.5,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 750.0
+},
+{
+"location": "West Covina",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 10.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1025.0
+},
+{
+"location": "West Hollywood",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1100.0
+},
+{
+"location": "West Sacramento",
+"county": "Yolo",
+"type": "City",
+"rate_percent": 9.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 925.0
+},
+{
+"location": "Westlake Village",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 10.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1025.0
+},
+{
+"location": "Westminster",
+"county": "Orange",
+"type": "City",
+"rate_percent": 9.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 925.0
+},
+{
+"location": "Westmorland",
+"county": "Imperial",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Wheatland",
+"county": "Yuba",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Whittier",
+"county": "Los Angeles",
+"type": "City",
+"rate_percent": 11.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 1100.0
+},
+{
+"location": "Wildomar",
+"county": "Riverside",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Williams",
+"county": "Colusa",
+"type": "City",
+"rate_percent": 8.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 825.0
+},
+{
+"location": "Willits",
+"county": "Mendocino",
+"type": "City",
+"rate_percent": 9.125,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 912.5
+},
+{
+"location": "Willows",
+"county": "Glenn",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Windsor",
+"county": "Sonoma",
+"type": "City",
+"rate_percent": 9.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 925.0
+},
+{
+"location": "Winters",
+"county": "Yolo",
+"type": "City",
+"rate_percent": 8.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 825.0
+},
+{
+"location": "Woodlake",
+"county": "Tulare",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Woodland",
+"county": "Yolo",
+"type": "City",
+"rate_percent": 8.0,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 800.0
+},
+{
+"location": "Woodside",
+"county": "San Mateo",
+"type": "City",
+"rate_percent": 9.375,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 937.5
+},
+{
+"location": "Yolo County",
+"county": "Yolo",
+"type": "County (unincorporated)",
+"rate_percent": 7.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 725.0
+},
+{
+"location": "Yorba Linda",
+"county": "Orange",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Yountville",
+"county": "Napa",
+"type": "City",
+"rate_percent": 7.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 775.0
+},
+{
+"location": "Yreka",
+"county": "Siskiyou",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Yuba City",
+"county": "Sutter",
+"type": "City",
+"rate_percent": 7.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 725.0
+},
+{
+"location": "Yuba County Unincorporated Area",
+"county": "Yuba",
+"type": "Unincorporated area",
+"rate_percent": 8.25,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 825.0
+},
+{
+"location": "Yucaipa",
+"county": "San Bernardino",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+},
+{
+"location": "Yucca Valley",
+"county": "San Bernardino",
+"type": "City",
+"rate_percent": 8.75,
+"effective_date": "2026-10-01",
+"tax_on_10000_usd": 875.0
+}
+]
+}

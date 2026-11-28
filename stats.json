@@ -1,0 +1,259 @@
+{
+ "base": "california-vehicle-sales-tax-rates-2026-10",
+ "rows": 541,
+ "cols": [
+  "location",
+  "county",
+  "type",
+  "rate_percent",
+  "effective_date",
+  "tax_on_10000_usd"
+ ],
+ "facts": [
+  "The dataset covers 541 places: 483 cities/towns and 58 other entries (unincorporated county areas).",
+  "Rates range from 7.25% (the statewide base, used in 44 places) to 11.75% (Lancaster, Palmdale).",
+  "On a $30,000 used car the difference between the lowest and highest rate is $1,350 in tax.",
+  "The median rate across all places is 8.75%.",
+  "In Orange County 35 places are listed; 24 of them use 7.75%, and the highest OC rate is 9.25% (Los Alamitos, Santa Ana, Seal Beach, Westminster).",
+  "Los Angeles County places range from 10.25% to 11.75%."
+ ],
+ "key": [
+  [
+   "Places",
+   "541"
+  ],
+  [
+   "Lowest rate",
+   "7.25%"
+  ],
+  [
+   "Highest rate",
+   "11.75%"
+  ],
+  [
+   "Median",
+   "8.75%"
+  ]
+ ],
+ "preview_title": "Preview: Orange County rates (highest first)",
+ "preview": {
+  "cols": [
+   "location",
+   "type",
+   "rate_percent",
+   "tax_on_10000_usd"
+  ],
+  "rows": [
+   [
+    "Los Alamitos",
+    "City",
+    "9.25%",
+    "$925.00"
+   ],
+   [
+    "Santa Ana",
+    "City",
+    "9.25%",
+    "$925.00"
+   ],
+   [
+    "Seal Beach",
+    "City",
+    "9.25%",
+    "$925.00"
+   ],
+   [
+    "Westminster",
+    "City",
+    "9.25%",
+    "$925.00"
+   ],
+   [
+    "Buena Park",
+    "City",
+    "8.75%",
+    "$875.00"
+   ],
+   [
+    "Fountain Valley",
+    "City",
+    "8.75%",
+    "$875.00"
+   ],
+   [
+    "Garden Grove",
+    "City",
+    "8.75%",
+    "$875.00"
+   ],
+   [
+    "La Habra",
+    "City",
+    "8.75%",
+    "$875.00"
+   ],
+   [
+    "La Palma",
+    "City",
+    "8.75%",
+    "$875.00"
+   ],
+   [
+    "Placentia",
+    "City",
+    "8.75%",
+    "$875.00"
+   ],
+   [
+    "Stanton",
+    "City",
+    "8.75%",
+    "$875.00"
+   ],
+   [
+    "Aliso Viejo",
+    "City",
+    "7.75%",
+    "$775.00"
+   ],
+   [
+    "Anaheim",
+    "City",
+    "7.75%",
+    "$775.00"
+   ],
+   [
+    "Brea",
+    "City",
+    "7.75%",
+    "$775.00"
+   ],
+   [
+    "Costa Mesa",
+    "City",
+    "7.75%",
+    "$775.00"
+   ],
+   [
+    "Cypress",
+    "City",
+    "7.75%",
+    "$775.00"
+   ],
+   [
+    "Dana Point",
+    "City",
+    "7.75%",
+    "$775.00"
+   ],
+   [
+    "Fullerton",
+    "City",
+    "7.75%",
+    "$775.00"
+   ],
+   [
+    "Huntington Beach",
+    "City",
+    "7.75%",
+    "$775.00"
+   ],
+   [
+    "Irvine",
+    "City",
+    "7.75%",
+    "$775.00"
+   ],
+   [
+    "Laguna Beach",
+    "City",
+    "7.75%",
+    "$775.00"
+   ],
+   [
+    "Laguna Hills",
+    "City",
+    "7.75%",
+    "$775.00"
+   ],
+   [
+    "Laguna Niguel",
+    "City",
+    "7.75%",
+    "$775.00"
+   ],
+   [
+    "Laguna Woods",
+    "City",
+    "7.75%",
+    "$775.00"
+   ],
+   [
+    "Lake Forest",
+    "City",
+    "7.75%",
+    "$775.00"
+   ],
+   [
+    "Mission Viejo",
+    "City",
+    "7.75%",
+    "$775.00"
+   ],
+   [
+    "Newport Beach",
+    "City",
+    "7.75%",
+    "$775.00"
+   ],
+   [
+    "Orange",
+    "City",
+    "7.75%",
+    "$775.00"
+   ],
+   [
+    "Orange County",
+    "County (unincorporated)",
+    "7.75%",
+    "$775.00"
+   ],
+   [
+    "Rancho Santa Margarita",
+    "City",
+    "7.75%",
+    "$775.00"
+   ],
+   [
+    "San Clemente",
+    "City",
+    "7.75%",
+    "$775.00"
+   ],
+   [
+    "San Juan Capistrano",
+    "City",
+    "7.75%",
+    "$775.00"
+   ],
+   [
+    "Tustin",
+    "City",
+    "7.75%",
+    "$775.00"
+   ],
+   [
+    "Villa Park",
+    "City",
+    "7.75%",
+    "$775.00"
+   ],
+   [
+    "Yorba Linda",
+    "City",
+    "7.75%",
+    "$775.00"
+   ]
+  ]
+ }
+}
