@@ -1,0 +1,81 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>California vehicle sales and use tax rates by city and county (effective October 1, 2026)</title><meta name="description" content="The sales or use tax rate that applies to a car bought in each of 541 California cities, towns and unincorporated county areas, as published by the Califor">
+<style>body{font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px;color:#1f2328;background:#fff}
+a{color:#c2410c}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:14px}th,td{border:1px solid #d0d7de;padding:4px 8px;text-align:left}
+code{background:#f6f8fa;padding:1px 4px;border-radius:4px}pre{background:#f6f8fa;padding:12px;overflow-x:auto}.dl{background:#fff7ed;border:1px solid #fed7aa;border-radius:8px;padding:8px 16px}
+footer{margin-top:40px;font-size:14px;color:#57606a}</style></head><body>
+<div class="dl"><strong>Download:</strong><ul><li><a href="california-vehicle-sales-tax-rates-2026-10.csv" download>california-vehicle-sales-tax-rates-2026-10.csv</a> (27 KB)</li><li><a href="california-vehicle-sales-tax-rates-2026-10.json" download>california-vehicle-sales-tax-rates-2026-10.json</a> (81 KB)</li></ul><a href="https://github.com/irvineautosales/california-vehicle-sales-tax-rates">Source and rebuild script on GitHub</a></div>
+<h1>California vehicle sales and use tax rates by city and county (effective October 1, 2026)</h1>
+<p>The sales or use tax rate that applies to a car bought in each of 541 California cities, towns and unincorporated county areas, as published by the California Department of Tax and Fee Administration (CDTFA) for October 1, 2026. The rate that applies is the one for the address where the car is registered.</p>
+<ul>
+<li><strong>Dataset page:</strong> <a href="https://www.irvineautosales.com/tools/california-vehicle-sales-tax-rates/">https://www.irvineautosales.com/tools/california-vehicle-sales-tax-rates/</a></li>
+<li><strong>Publisher:</strong> Irvine Used Cars (irvineautosales.com), Irvine, California</li>
+<li><strong>Source:</strong> California Department of Tax and Fee Administration (CDTFA), California City &amp; County Sales &amp; Use Tax Rates - <a href="https://cdtfa.ca.gov/taxes-and-fees/sales-use-tax-rates.htm">https://cdtfa.ca.gov/taxes-and-fees/sales-use-tax-rates.htm</a></li>
+<li><strong>Source data as of / retrieved:</strong> rates effective 2026-10-01 / retrieved 2026-11-28</li>
+<li><strong>Coverage:</strong> All of California: 541 places (483 cities/towns, 58 unincorporated county areas)</li>
+<li><strong>License of this processed dataset:</strong> CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) - please credit "Irvine Used Cars, irvineautosales.com" and link to the dataset page.</li>
+<li><strong>License of the source:</strong> California state government public information (CDTFA)</li>
+</ul>
+<h2>Files</h2>
+<ul>
+<li><code>california-vehicle-sales-tax-rates-2026-10.csv</code> - 541 rows, 28 KB</li>
+<li><code>california-vehicle-sales-tax-rates-2026-10.json</code> - 541 rows, 83 KB</li>
+<li><code>build_dataset.py</code> + <code>common.py</code> - the scripts that download the official source files and rebuilds everything (Python 3, standard library only).</li>
+</ul>
+<h2>Data dictionary</h2>
+<h3><code>california-vehicle-sales-tax-rates-2026-10.csv</code> / <code>.json</code></h3>
+<table>
+<thead>
+<tr>
+<th>Column</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>location</code></td>
+<td>City/town name, or "<Name> County" for unincorporated areas.</td>
+</tr>
+<tr>
+<td><code>county</code></td>
+<td>County the place is in.</td>
+</tr>
+<tr>
+<td><code>type</code></td>
+<td>"City" or "County (unincorporated)".</td>
+</tr>
+<tr>
+<td><code>rate_percent</code></td>
+<td>Total sales and use tax rate in percent (state + local + district taxes).</td>
+</tr>
+<tr>
+<td><code>effective_date</code></td>
+<td>Date the rate took effect (YYYY-MM-DD).</td>
+</tr>
+<tr>
+<td><code>tax_on_10000_usd</code></td>
+<td>Tax on a $10,000 taxable price at this rate, in USD (illustration).</td>
+</tr>
+</tbody>
+</table>
+<h2>Method and caveats</h2>
+<ul>
+<li>Rates come from the CDTFA city and county rate table effective October 1, 2026. Some areas inside a city can have different district taxes; CDTFA's address lookup (maps.cdtfa.ca.gov) is the final word for an exact address.</li>
+<li>For a car, the rate for the buyer's registration address applies - not the seller's. On a private-party purchase the buyer pays use tax to the DMV at registration.</li>
+<li>tax_on_10000_usd is a simple illustration (rate x $10,000); it ignores trade-in credits, exemptions and DMV fees.</li>
+<li>The build script reads the rate table already parsed for our calculator (tools/data/ca-rates.json); re-run it after the CDTFA table changes.</li>
+</ul>
+<h2>Key findings (computed from this release)</h2>
+<ol>
+<li>The dataset covers 541 places: 483 cities/towns and 58 other entries (unincorporated county areas).</li>
+<li>Rates range from 7.25% (the statewide base, used in 44 places) to 11.75% (Lancaster, Palmdale).</li>
+<li>On a $30,000 used car the difference between the lowest and highest rate is $1,350 in tax.</li>
+<li>The median rate across all places is 8.75%.</li>
+<li>In Orange County 35 places are listed; 24 of them use 7.75%, and the highest OC rate is 9.25% (Los Alamitos, Santa Ana, Seal Beach, Westminster).</li>
+<li>Los Angeles County places range from 10.25% to 11.75%.</li>
+</ol>
+<h2>How to cite</h2>
+<p>Irvine Used Cars (2026). <em>California vehicle sales and use tax rates by city and county (effective October 1, 2026)</em> (release 2026-11-28). Based on California Department of Tax and Fee Administration (CDTFA), California City &amp; County Sales &amp; Use Tax Rates. <a href="https://www.irvineautosales.com/tools/california-vehicle-sales-tax-rates/">https://www.irvineautosales.com/tools/california-vehicle-sales-tax-rates/</a></p>
+<p>This dataset is provided as-is for information; it is not legal, tax or safety advice. Always confirm with the official source.</p>
+<footer>Published by Irvine Used Cars, Irvine, California. Data is provided as is; not legal, tax or financial advice.</footer>
+</body></html>
