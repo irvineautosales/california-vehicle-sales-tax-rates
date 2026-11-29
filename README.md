@@ -50,3 +50,7 @@ The sales or use tax rate that applies to a car bought in each of 541 California
 Irvine Used Cars (2026). *California vehicle sales and use tax rates by city and county (effective October 1, 2026)* (release 2026-11-28). Based on California Department of Tax and Fee Administration (CDTFA), California City & County Sales & Use Tax Rates. https://www.irvineautosales.com/tools/california-vehicle-sales-tax-rates/
 
 This dataset is provided as-is for information; it is not legal, tax or safety advice. Always confirm with the official source.
+
+## API description
+
+The JSON file is a static, read-only endpoint (no key, no parameters). An OpenAPI 3.0 description is in [`openapi.json`](openapi.json).
